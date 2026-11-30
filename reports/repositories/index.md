@@ -10,8 +10,8 @@ A repository with many open pull requests or issues, or a slow first response, n
 <pre><code>
      Repository      | People | PRs | Merged | First response | Open PRs | Issues | Open issues | Bot PRs / open | PRs per month, 24 months chart 
 ---------------------+--------+-----+--------+----------------+----------+--------+-------------+----------------+--------------------------------
- trino-gateway       |     78 | 201 |    150 | 16h 59m        |       25 |     62 |         121 | 433 / 3        | ▄▄▄▃▂▂▄▅▃▂▃▂▃▅▅▃▂▂▃▃▂▄██       
- trino-go-client     |      8 |  95 |     90 | 5d 14h         |        1 |     38 |           0 | 0 / 0          | .▁▁▁▁▁.▁▁▁.▂▁...▁..▁▁▄█▄       
+ trino-gateway       |     77 | 200 |    156 | 16h 54m        |       18 |     62 |         119 | 433 / 1        | ▄▄▄▃▂▂▄▅▃▂▃▂▃▅▅▃▂▂▃▃▂▄██       
+ trino-go-client     |      8 |  95 |     89 | 5d 14h         |        1 |     38 |           0 | 0 / 0          | .▁▁▁▁▁.▁▁▁.▂▁...▁..▁▁▄█▄       
  charts              |     46 |  60 |     39 | 1d 13h         |        5 |     15 |          11 | 20 / 4         | ▄▆▃▆▄█▃▄.▃..▂▄▁▄▆▃▄▂▂▂█.       
  trino-python-client |     36 |  56 |     29 | 4d 0h          |       31 |     19 |          34 | 0 / 0          | ▆▆▆▂▃▂▃▃▂.▁.▂▃▁▃▃▂▅█▆▅▄▄       
  trino-query-ui      |      8 |  43 |     39 | 20h 38m        |        2 |      6 |           5 | 31 / 4         | ....▃▁.▁.▁▁▁▅....▂▂▂▇█▂▁       
@@ -20,7 +20,7 @@ A repository with many open pull requests or issues, or a slow first response, n
  trino-csharp-client |      8 |   4 |      0 | 7h 46m         |       11 |      3 |          14 | 0 / 0          | █▄▄▅▅.....▂..▂▂......▄..       
 (8 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/437b97606c777d2315216a4384d9affb8e519f90/sql/repositories/01-activity.sql)
+[query](https://github.com/trinodb/reports/blob/e8e31c0f65df91478d7649a9bc0b1991411abb66/sql/repositories/01-activity.sql)
 
 ## Open pull requests
 
@@ -32,47 +32,47 @@ Merge or close approved pull requests, answer the ones without a response, and a
 <tr><th>Repository</th><th>PR</th><th>Title</th><th>Author</th><th>Open for</th><th>Review</th><th>Last response</th></tr>
 </thead>
 <tbody>
-<tr><td>charts</td><td><a href="https://github.com/trinodb/charts/pull/468">#468</a></td><td>Release Trino Gateway chart 1.23.0</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>39d 10h</td><td>no response</td><td></td></tr>
-<tr><td>charts</td><td><a href="https://github.com/trinodb/charts/pull/471">#471</a></td><td>Add HTTPRoute support to the Trino Gateway chart</td><td><a href="https://github.com/sdaberdaku">sdaberdaku</a></td><td>31d 11h</td><td>no response</td><td></td></tr>
-<tr><td>charts</td><td><a href="https://github.com/trinodb/charts/pull/472">#472</a></td><td>Allow an existing Secret for the Trino Gateway configuration</td><td><a href="https://github.com/sdaberdaku">sdaberdaku</a></td><td>31d 10h</td><td>no response</td><td></td></tr>
-<tr><td>charts</td><td><a href="https://github.com/trinodb/charts/pull/178">#178</a></td><td>Test with dynamic catalogs</td><td><a href="https://github.com/nineinchnick">nineinchnick</a></td><td>910d 18h</td><td>commented</td><td>908d 14h</td></tr>
-<tr><td>charts</td><td><a href="https://github.com/trinodb/charts/pull/409">#409</a></td><td>Add query-manager.required-workers guidance to KEDA documentation</td><td><a href="https://github.com/jmealo">jmealo</a></td><td>246d 11h</td><td>commented</td><td>49d 16h</td></tr>
-<tr><td>trino-csharp-client</td><td><a href="https://github.com/trinodb/trino-csharp-client/pull/4">#4</a></td><td>Add release labelling</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>710d 9h</td><td>approved</td><td>708d 5h</td></tr>
-<tr><td>trino-csharp-client</td><td><a href="https://github.com/trinodb/trino-csharp-client/pull/15">#15</a></td><td>Fix error deserialization with non-empty suppressed filed</td><td><a href="https://github.com/stelmukhov">stelmukhov</a></td><td>638d 19h</td><td>approved</td><td>616d 10h</td></tr>
-<tr><td>trino-csharp-client</td><td><a href="https://github.com/trinodb/trino-csharp-client/pull/21">#21</a></td><td>Add the toString override to build the role header string</td><td><a href="https://github.com/SaravananPrasadh-SP">SaravananPrasadh-SP</a></td><td>614d 15h</td><td>approved</td><td>607d 9h</td></tr>
-<tr><td>trino-csharp-client</td><td><a href="https://github.com/trinodb/trino-csharp-client/pull/26">#26</a></td><td>Fix httpClient initialization in StatementClientV1 class.</td><td><a href="https://github.com/Szychulski">Szychulski</a></td><td>578d 19h</td><td>approved</td><td>527d 10h</td></tr>
-<tr><td>trino-csharp-client</td><td><a href="https://github.com/trinodb/trino-csharp-client/pull/13">#13</a></td><td>Fix NaN values handling in the progressPercentage property</td><td><a href="https://github.com/stelmukhov">stelmukhov</a></td><td>645d 19h</td><td>approved</td><td>282d 16h</td></tr>
-<tr><td>trino-csharp-client</td><td><a href="https://github.com/trinodb/trino-csharp-client/pull/34">#34</a></td><td>Add release flow for nuget.org</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>282d 3h</td><td>approved</td><td>281d 20h</td></tr>
-<tr><td>trino-csharp-client</td><td><a href="https://github.com/trinodb/trino-csharp-client/pull/33">#33</a></td><td>bugfix: json response fails because of wrong field type "suppressed"</td><td><a href="https://github.com/razgaou">razgaou</a></td><td>304d 19h</td><td>no response</td><td></td></tr>
-<tr><td>trino-csharp-client</td><td><a href="https://github.com/trinodb/trino-csharp-client/pull/25">#25</a></td><td>Fix case when cancellation token was requested but query was not ca...</td><td><a href="https://github.com/MAF1N">MAF1N</a></td><td>596d 15h</td><td>commented</td><td>588d 12h</td></tr>
-<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/pull/1493">#1493</a></td><td>Show a permission error for HTTP 403 in the web UI</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>2d 10h</td><td>approved</td><td>16h 39m</td></tr>
-<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/pull/1458">#1458</a></td><td>Anchor the role regex examples in the security docs</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>9d 3h</td><td>approved</td><td>16h 36m</td></tr>
-<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/pull/923">#923</a></td><td>Refactor routing logics and remove unused lookups</td><td><a href="https://github.com/oneonestar">oneonestar</a></td><td>284d 22h</td><td>approved</td><td>16h 33m</td></tr>
-<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/pull/1441">#1441</a></td><td>Limit request body size and SQL nesting depth</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>10d 8h</td><td>approved</td><td>16h 33m</td></tr>
-<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/pull/1376">#1376</a></td><td>Ignore malformed Basic authorization headers</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>32d 15h</td><td>approved</td><td>16h 22m</td></tr>
-<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/pull/1455">#1455</a></td><td>Do not follow redirects in cluster monitors</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>9d 4h</td><td>approved</td><td>16h 19m</td></tr>
-<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/pull/1487">#1487</a></td><td>Add property to deactivate Basic authentication</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>3d 6h</td><td>approved</td><td>16h 19m</td></tr>
-<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/pull/1486">#1486</a></td><td>Correct the user extraction docs of the request analyzer</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>4d 7h</td><td>approved</td><td>16h 18m</td></tr>
-<tr><td>trino-go-client</td><td><a href="https://github.com/trinodb/trino-go-client/pull/304">#304</a></td><td>Skip the cancel on Close when the server has ended a spooled query</td><td><a href="https://github.com/slachiewicz">slachiewicz</a></td><td>20d 6h</td><td>commented</td><td>8d 20h</td></tr>
-<tr><td>trino-js-client</td><td><a href="https://github.com/trinodb/trino-js-client/pull/994">#994</a></td><td>Export the Trino header names</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>61d 6h</td><td>no response</td><td></td></tr>
-<tr><td>trino-js-client</td><td><a href="https://github.com/trinodb/trino-js-client/pull/1003">#1003</a></td><td>Add AbortSignal support to query</td><td><a href="https://github.com/arcman7">arcman7</a></td><td>51d 9h</td><td>no response</td><td></td></tr>
-<tr><td>trino-js-client</td><td><a href="https://github.com/trinodb/trino-js-client/pull/944">#944</a></td><td>add abortSignal support to query()</td><td><a href="https://github.com/SamBove">SamBove</a></td><td>369d 9h</td><td>commented</td><td>86d 6h</td></tr>
-<tr><td>trino-js-client</td><td><a href="https://github.com/trinodb/trino-js-client/pull/956">#956</a></td><td>Remove axios in favor of native fetch + undici</td><td><a href="https://github.com/GeoBradDev">GeoBradDev</a></td><td>192d 5h</td><td>commented</td><td>50d 6h</td></tr>
-<tr><td>trino-js-client</td><td><a href="https://github.com/trinodb/trino-js-client/pull/855">#855</a></td><td>feat: add jwt auth (#524)</td><td><a href="https://github.com/emmc15">emmc15</a></td><td>499d 2h</td><td>commented</td><td>3d 19h</td></tr>
-<tr><td>trino-python-client</td><td><a href="https://github.com/trinodb/trino-python-client/pull/400">#400</a></td><td>add an option to deferred fetch result in Cursor.execute()</td><td><a href="https://github.com/dungdm93">dungdm93</a></td><td>1208d 20h</td><td>approved</td><td>1157d 21h</td></tr>
-<tr><td>trino-python-client</td><td><a href="https://github.com/trinodb/trino-python-client/pull/657">#657</a></td><td>Make Python 3.11 min supported version; adapt CI to changes in rece...</td><td><a href="https://github.com/azawlocki-sbdt">azawlocki-sbdt</a></td><td>2d 16h</td><td>approved</td><td>1d 9h</td></tr>
-<tr><td>trino-python-client</td><td><a href="https://github.com/trinodb/trino-python-client/pull/322">#322</a></td><td>Add type hints for sqlalchemy</td><td><a href="https://github.com/damian3031">damian3031</a></td><td>1415d 20h</td><td>no response</td><td></td></tr>
-<tr><td>trino-python-client</td><td><a href="https://github.com/trinodb/trino-python-client/pull/631">#631</a></td><td>Add literal_processor to TIMESTAMP, TIME and DATE SQLAlchemy types</td><td><a href="https://github.com/hashhar">hashhar</a></td><td>102d 15h</td><td>no response</td><td></td></tr>
-<tr><td>trino-python-client</td><td><a href="https://github.com/trinodb/trino-python-client/pull/645">#645</a></td><td>Acknowledge spooled segments once decoded</td><td><a href="https://github.com/aminghadersohi">aminghadersohi</a></td><td>63d 16h</td><td>no response</td><td></td></tr>
-<tr><td>trino-python-client</td><td><a href="https://github.com/trinodb/trino-python-client/pull/646">#646</a></td><td>Use GitHub App token in Python versions update workflow</td><td><a href="https://github.com/hashhar">hashhar</a></td><td>57d 13h</td><td>no response</td><td></td></tr>
-<tr><td>trino-python-client</td><td><a href="https://github.com/trinodb/trino-python-client/pull/647">#647</a></td><td>Enable SQL compilation caching for the ignore-nulls window functions</td><td><a href="https://github.com/rebkwok">rebkwok</a></td><td>43d 15h</td><td>no response</td><td></td></tr>
-<tr><td>trino-python-client</td><td><a href="https://github.com/trinodb/trino-python-client/pull/648">#648</a></td><td>docs: document all Connection parameters in docstring and README</td><td><a href="https://github.com/Shahzeb-DataEngineer">Shahzeb-DataEngineer</a></td><td>37d 1h</td><td>no response</td><td></td></tr>
-<tr><td>trino-query-ui</td><td><a href="https://github.com/trinodb/trino-query-ui/pull/93">#93</a></td><td>Verify formatted SQL with the lexer</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>45d 1h</td><td>no response</td><td></td></tr>
-<tr><td>trino-query-ui</td><td><a href="https://github.com/trinodb/trino-query-ui/pull/100">#100</a></td><td>Remove the duplicate Ctrl+Enter command</td><td><a href="https://github.com/BobDu">BobDu</a></td><td>11d 0h</td><td>no response</td><td></td></tr>
+<tr><td>charts</td><td><a href="https://github.com/trinodb/charts/pull/468">#468</a></td><td>Release Trino Gateway chart 1.23.0</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>40d 10h</td><td>no response</td><td></td></tr>
+<tr><td>charts</td><td><a href="https://github.com/trinodb/charts/pull/471">#471</a></td><td>Add HTTPRoute support to the Trino Gateway chart</td><td><a href="https://github.com/sdaberdaku">sdaberdaku</a></td><td>32d 11h</td><td>no response</td><td></td></tr>
+<tr><td>charts</td><td><a href="https://github.com/trinodb/charts/pull/472">#472</a></td><td>Allow an existing Secret for the Trino Gateway configuration</td><td><a href="https://github.com/sdaberdaku">sdaberdaku</a></td><td>32d 10h</td><td>no response</td><td></td></tr>
+<tr><td>charts</td><td><a href="https://github.com/trinodb/charts/pull/178">#178</a></td><td>Test with dynamic catalogs</td><td><a href="https://github.com/nineinchnick">nineinchnick</a></td><td>911d 18h</td><td>commented</td><td>909d 14h</td></tr>
+<tr><td>charts</td><td><a href="https://github.com/trinodb/charts/pull/409">#409</a></td><td>Add query-manager.required-workers guidance to KEDA documentation</td><td><a href="https://github.com/jmealo">jmealo</a></td><td>247d 12h</td><td>commented</td><td>50d 16h</td></tr>
+<tr><td>trino-csharp-client</td><td><a href="https://github.com/trinodb/trino-csharp-client/pull/4">#4</a></td><td>Add release labelling</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>711d 9h</td><td>approved</td><td>709d 5h</td></tr>
+<tr><td>trino-csharp-client</td><td><a href="https://github.com/trinodb/trino-csharp-client/pull/15">#15</a></td><td>Fix error deserialization with non-empty suppressed filed</td><td><a href="https://github.com/stelmukhov">stelmukhov</a></td><td>639d 19h</td><td>approved</td><td>617d 10h</td></tr>
+<tr><td>trino-csharp-client</td><td><a href="https://github.com/trinodb/trino-csharp-client/pull/21">#21</a></td><td>Add the toString override to build the role header string</td><td><a href="https://github.com/SaravananPrasadh-SP">SaravananPrasadh-SP</a></td><td>615d 15h</td><td>approved</td><td>608d 9h</td></tr>
+<tr><td>trino-csharp-client</td><td><a href="https://github.com/trinodb/trino-csharp-client/pull/26">#26</a></td><td>Fix httpClient initialization in StatementClientV1 class.</td><td><a href="https://github.com/Szychulski">Szychulski</a></td><td>579d 20h</td><td>approved</td><td>528d 11h</td></tr>
+<tr><td>trino-csharp-client</td><td><a href="https://github.com/trinodb/trino-csharp-client/pull/13">#13</a></td><td>Fix NaN values handling in the progressPercentage property</td><td><a href="https://github.com/stelmukhov">stelmukhov</a></td><td>646d 19h</td><td>approved</td><td>283d 16h</td></tr>
+<tr><td>trino-csharp-client</td><td><a href="https://github.com/trinodb/trino-csharp-client/pull/34">#34</a></td><td>Add release flow for nuget.org</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>283d 3h</td><td>approved</td><td>282d 20h</td></tr>
+<tr><td>trino-csharp-client</td><td><a href="https://github.com/trinodb/trino-csharp-client/pull/33">#33</a></td><td>bugfix: json response fails because of wrong field type "suppressed"</td><td><a href="https://github.com/razgaou">razgaou</a></td><td>305d 19h</td><td>no response</td><td></td></tr>
+<tr><td>trino-csharp-client</td><td><a href="https://github.com/trinodb/trino-csharp-client/pull/25">#25</a></td><td>Fix case when cancellation token was requested but query was not ca...</td><td><a href="https://github.com/MAF1N">MAF1N</a></td><td>597d 15h</td><td>commented</td><td>589d 12h</td></tr>
+<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/pull/923">#923</a></td><td>Refactor routing logics and remove unused lookups</td><td><a href="https://github.com/oneonestar">oneonestar</a></td><td>285d 22h</td><td>approved</td><td>9h 17m</td></tr>
+<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/pull/1449">#1449</a></td><td>Validate the issuer of OIDC ID tokens</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>10d 10h</td><td>no response</td><td></td></tr>
+<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/pull/940">#940</a></td><td>Add config for USER query history visibility</td><td><a href="https://github.com/koszti">koszti</a></td><td>278d 22h</td><td>changes requested</td><td>61d 23h</td></tr>
+<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/pull/669">#669</a></td><td>Add launcher and create tar for trino-gateway</td><td><a href="https://github.com/anilsomisetty">anilsomisetty</a></td><td>593d 17h</td><td>commented</td><td>61d 1h</td></tr>
+<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/pull/1172">#1172</a></td><td>Add PING monitor for backend liveness checks</td><td><a href="https://github.com/Chaho12">Chaho12</a></td><td>143d 2h</td><td>changes requested</td><td>59d 23h</td></tr>
+<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/pull/1138">#1138</a></td><td>Check Web UI dependency licenses</td><td><a href="https://github.com/hhiamte">hhiamte</a></td><td>161d 4h</td><td>changes requested</td><td>34d 10h</td></tr>
+<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/pull/938">#938</a></td><td>Add API specific endpoints for routing rules</td><td><a href="https://github.com/koszti">koszti</a></td><td>279d 7h</td><td>commented</td><td>34d 0h</td></tr>
+<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/pull/816">#816</a></td><td>Add table for Gateway audit logs</td><td><a href="https://github.com/kjsbot">kjsbot</a></td><td>332d 4h</td><td>commented</td><td>32d 22h</td></tr>
+<tr><td>trino-go-client</td><td><a href="https://github.com/trinodb/trino-go-client/pull/304">#304</a></td><td>Skip the cancel on Close when the server has ended a spooled query</td><td><a href="https://github.com/slachiewicz">slachiewicz</a></td><td>21d 6h</td><td>commented</td><td>9d 20h</td></tr>
+<tr><td>trino-js-client</td><td><a href="https://github.com/trinodb/trino-js-client/pull/994">#994</a></td><td>Export the Trino header names</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>62d 6h</td><td>no response</td><td></td></tr>
+<tr><td>trino-js-client</td><td><a href="https://github.com/trinodb/trino-js-client/pull/1003">#1003</a></td><td>Add AbortSignal support to query</td><td><a href="https://github.com/arcman7">arcman7</a></td><td>52d 9h</td><td>no response</td><td></td></tr>
+<tr><td>trino-js-client</td><td><a href="https://github.com/trinodb/trino-js-client/pull/944">#944</a></td><td>add abortSignal support to query()</td><td><a href="https://github.com/SamBove">SamBove</a></td><td>370d 9h</td><td>commented</td><td>87d 6h</td></tr>
+<tr><td>trino-js-client</td><td><a href="https://github.com/trinodb/trino-js-client/pull/956">#956</a></td><td>Remove axios in favor of native fetch + undici</td><td><a href="https://github.com/GeoBradDev">GeoBradDev</a></td><td>193d 5h</td><td>commented</td><td>51d 6h</td></tr>
+<tr><td>trino-js-client</td><td><a href="https://github.com/trinodb/trino-js-client/pull/855">#855</a></td><td>feat: add jwt auth (#524)</td><td><a href="https://github.com/emmc15">emmc15</a></td><td>500d 2h</td><td>commented</td><td>4d 19h</td></tr>
+<tr><td>trino-python-client</td><td><a href="https://github.com/trinodb/trino-python-client/pull/400">#400</a></td><td>add an option to deferred fetch result in Cursor.execute()</td><td><a href="https://github.com/dungdm93">dungdm93</a></td><td>1209d 20h</td><td>approved</td><td>1158d 21h</td></tr>
+<tr><td>trino-python-client</td><td><a href="https://github.com/trinodb/trino-python-client/pull/657">#657</a></td><td>Make Python 3.11 min supported version; adapt CI to changes in rece...</td><td><a href="https://github.com/azawlocki-sbdt">azawlocki-sbdt</a></td><td>3d 16h</td><td>approved</td><td>2d 10h</td></tr>
+<tr><td>trino-python-client</td><td><a href="https://github.com/trinodb/trino-python-client/pull/322">#322</a></td><td>Add type hints for sqlalchemy</td><td><a href="https://github.com/damian3031">damian3031</a></td><td>1416d 20h</td><td>no response</td><td></td></tr>
+<tr><td>trino-python-client</td><td><a href="https://github.com/trinodb/trino-python-client/pull/631">#631</a></td><td>Add literal_processor to TIMESTAMP, TIME and DATE SQLAlchemy types</td><td><a href="https://github.com/hashhar">hashhar</a></td><td>103d 15h</td><td>no response</td><td></td></tr>
+<tr><td>trino-python-client</td><td><a href="https://github.com/trinodb/trino-python-client/pull/645">#645</a></td><td>Acknowledge spooled segments once decoded</td><td><a href="https://github.com/aminghadersohi">aminghadersohi</a></td><td>64d 16h</td><td>no response</td><td></td></tr>
+<tr><td>trino-python-client</td><td><a href="https://github.com/trinodb/trino-python-client/pull/646">#646</a></td><td>Use GitHub App token in Python versions update workflow</td><td><a href="https://github.com/hashhar">hashhar</a></td><td>58d 13h</td><td>no response</td><td></td></tr>
+<tr><td>trino-python-client</td><td><a href="https://github.com/trinodb/trino-python-client/pull/647">#647</a></td><td>Enable SQL compilation caching for the ignore-nulls window functions</td><td><a href="https://github.com/rebkwok">rebkwok</a></td><td>44d 15h</td><td>no response</td><td></td></tr>
+<tr><td>trino-python-client</td><td><a href="https://github.com/trinodb/trino-python-client/pull/648">#648</a></td><td>docs: document all Connection parameters in docstring and README</td><td><a href="https://github.com/Shahzeb-DataEngineer">Shahzeb-DataEngineer</a></td><td>38d 1h</td><td>no response</td><td></td></tr>
+<tr><td>trino-query-ui</td><td><a href="https://github.com/trinodb/trino-query-ui/pull/93">#93</a></td><td>Verify formatted SQL with the lexer</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>46d 1h</td><td>no response</td><td></td></tr>
+<tr><td>trino-query-ui</td><td><a href="https://github.com/trinodb/trino-query-ui/pull/100">#100</a></td><td>Remove the duplicate Ctrl+Enter command</td><td><a href="https://github.com/BobDu">BobDu</a></td><td>12d 0h</td><td>no response</td><td></td></tr>
 </tbody>
 </table>
 
-[query](https://github.com/trinodb/reports/blob/437b97606c777d2315216a4384d9affb8e519f90/sql/repositories/02-open-pull-requests.sql)
+[query](https://github.com/trinodb/reports/blob/e8e31c0f65df91478d7649a9bc0b1991411abb66/sql/repositories/02-open-pull-requests.sql)
 
 ## Issues without an answer
 
@@ -84,32 +84,32 @@ An answer, even a question or a label, tells the reporter that someone read it. 
 <tr><th>Repository</th><th>Issue</th><th>Title</th><th>Author</th><th>Open for</th></tr>
 </thead>
 <tbody>
-<tr><td>charts</td><td><a href="https://github.com/trinodb/charts/issues/473">#473</a></td><td>`maxHeapSize: null` is ignored with Helm `4.2+` when Trino is a subchart</td><td><a href="https://github.com/didinator">didinator</a></td><td>30d 9h</td></tr>
-<tr><td>trino-csharp-client</td><td><a href="https://github.com/trinodb/trino-csharp-client/issues/32">#32</a></td><td>bug: failed json response parsing (Hive metastore connector)</td><td><a href="https://github.com/razgaou">razgaou</a></td><td>304d 19h</td></tr>
-<tr><td>trino-csharp-client</td><td><a href="https://github.com/trinodb/trino-csharp-client/issues/35">#35</a></td><td>IsTimeout check is not platform independent</td><td><a href="https://github.com/petr-pokorny-absa">petr-pokorny-absa</a></td><td>234d 22h</td></tr>
-<tr><td>trino-csharp-client</td><td><a href="https://github.com/trinodb/trino-csharp-client/issues/36">#36</a></td><td>Nuget package</td><td><a href="https://github.com/jzabroski">jzabroski</a></td><td>226d 12h</td></tr>
-<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/issues/822">#822</a></td><td>Avoid FixedHostPortGenericContainer in TestOIDC</td><td><a href="https://github.com/ebyhr">ebyhr</a></td><td>329d 20h</td></tr>
-<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/issues/878">#878</a></td><td>Routing rules execute all matching rules' actions instead of stopping at firs...</td><td><a href="https://github.com/Setsushin">Setsushin</a></td><td>303d 20h</td></tr>
-<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/issues/1171">#1171</a></td><td>Extending Trino Gateway to route to Kyuubi (and beyond Trino)</td><td><a href="https://github.com/Chaho12">Chaho12</a></td><td>142d 2h</td></tr>
-<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/issues/1217">#1217</a></td><td>Allow a backend cluster to belong to multiple routing groups (1:1 -&gt; 1:N)</td><td><a href="https://github.com/Chaho12">Chaho12</a></td><td>116d 23h</td></tr>
-<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/issues/1219">#1219</a></td><td>ClusterStatsHttpMonitor is broken with Trino 483+</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>116d 2h</td></tr>
-<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/issues/1235">#1235</a></td><td>Routing group follow-up requests fail in multi-pod trino-gateway's</td><td><a href="https://github.com/hpopuri2">hpopuri2</a></td><td>107d 21h</td></tr>
-<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/issues/1346">#1346</a></td><td>Replace backend wording for Trino clusters in the docs</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>40d 4h</td></tr>
-<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/issues/1362">#1362</a></td><td>Add web UI tests against a running Trino Gateway</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>34d 9h</td></tr>
-<tr><td>trino-js-client</td><td><a href="https://github.com/trinodb/trino-js-client/issues/979">#979</a></td><td>Track the downstream move to @trinodb/trino-js-client</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>86d 6h</td></tr>
-<tr><td>trino-js-client</td><td><a href="https://github.com/trinodb/trino-js-client/issues/992">#992</a></td><td>Session statements are dropped when their iterator is never drained</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>61d 10h</td></tr>
-<tr><td>trino-js-client</td><td><a href="https://github.com/trinodb/trino-js-client/issues/993">#993</a></td><td>Columns omits typeSignature, and next() yields any</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>61d 10h</td></tr>
-<tr><td>trino-python-client</td><td><a href="https://github.com/trinodb/trino-python-client/issues/602">#602</a></td><td>SQLAlchemy bulk insert is executed per row</td><td><a href="https://github.com/varvarvarvar">varvarvarvar</a></td><td>212d 20h</td></tr>
-<tr><td>trino-python-client</td><td><a href="https://github.com/trinodb/trino-python-client/issues/643">#643</a></td><td>KerberosAuthentication default MUTUAL_REQUIRED always fails against Trino (no...</td><td><a href="https://github.com/aminghadersohi">aminghadersohi</a></td><td>63d 19h</td></tr>
-<tr><td>trino-python-client</td><td><a href="https://github.com/trinodb/trino-python-client/issues/644">#644</a></td><td>Final spooled segment is not acknowledged when reading stops at the last row</td><td><a href="https://github.com/aminghadersohi">aminghadersohi</a></td><td>63d 16h</td></tr>
-<tr><td>trino-python-client</td><td><a href="https://github.com/trinodb/trino-python-client/issues/649">#649</a></td><td>SQLAlchemy get_indexes returns no partition index when the schema name needs ...</td><td><a href="https://github.com/RaphaelFakhri">RaphaelFakhri</a></td><td>34d 22h</td></tr>
-<tr><td>trino-python-client</td><td><a href="https://github.com/trinodb/trino-python-client/issues/658">#658</a></td><td>Drop Python 3.9 from CI test matrix, add 3.14 and 3.15 instead</td><td><a href="https://github.com/azawlocki-sbdt">azawlocki-sbdt</a></td><td>2d 16h</td></tr>
-<tr><td>trino-query-ui</td><td><a href="https://github.com/trinodb/trino-query-ui/issues/91">#91</a></td><td>Format SQL ignores the selection</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>45d 2h</td></tr>
-<tr><td>trino-query-ui</td><td><a href="https://github.com/trinodb/trino-query-ui/issues/92">#92</a></td><td>Verify that formatting preserves the query tokens</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>45d 2h</td></tr>
+<tr><td>charts</td><td><a href="https://github.com/trinodb/charts/issues/473">#473</a></td><td>`maxHeapSize: null` is ignored with Helm `4.2+` when Trino is a subchart</td><td><a href="https://github.com/didinator">didinator</a></td><td>31d 9h</td></tr>
+<tr><td>trino-csharp-client</td><td><a href="https://github.com/trinodb/trino-csharp-client/issues/32">#32</a></td><td>bug: failed json response parsing (Hive metastore connector)</td><td><a href="https://github.com/razgaou">razgaou</a></td><td>305d 19h</td></tr>
+<tr><td>trino-csharp-client</td><td><a href="https://github.com/trinodb/trino-csharp-client/issues/35">#35</a></td><td>IsTimeout check is not platform independent</td><td><a href="https://github.com/petr-pokorny-absa">petr-pokorny-absa</a></td><td>235d 22h</td></tr>
+<tr><td>trino-csharp-client</td><td><a href="https://github.com/trinodb/trino-csharp-client/issues/36">#36</a></td><td>Nuget package</td><td><a href="https://github.com/jzabroski">jzabroski</a></td><td>227d 12h</td></tr>
+<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/issues/822">#822</a></td><td>Avoid FixedHostPortGenericContainer in TestOIDC</td><td><a href="https://github.com/ebyhr">ebyhr</a></td><td>330d 20h</td></tr>
+<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/issues/878">#878</a></td><td>Routing rules execute all matching rules' actions instead of stopping at firs...</td><td><a href="https://github.com/Setsushin">Setsushin</a></td><td>304d 20h</td></tr>
+<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/issues/1171">#1171</a></td><td>Extending Trino Gateway to route to Kyuubi (and beyond Trino)</td><td><a href="https://github.com/Chaho12">Chaho12</a></td><td>143d 2h</td></tr>
+<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/issues/1217">#1217</a></td><td>Allow a backend cluster to belong to multiple routing groups (1:1 -&gt; 1:N)</td><td><a href="https://github.com/Chaho12">Chaho12</a></td><td>117d 23h</td></tr>
+<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/issues/1219">#1219</a></td><td>ClusterStatsHttpMonitor is broken with Trino 483+</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>117d 2h</td></tr>
+<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/issues/1235">#1235</a></td><td>Routing group follow-up requests fail in multi-pod trino-gateway's</td><td><a href="https://github.com/hpopuri2">hpopuri2</a></td><td>108d 21h</td></tr>
+<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/issues/1346">#1346</a></td><td>Replace backend wording for Trino clusters in the docs</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>41d 4h</td></tr>
+<tr><td>trino-gateway</td><td><a href="https://github.com/trinodb/trino-gateway/issues/1362">#1362</a></td><td>Add web UI tests against a running Trino Gateway</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>35d 9h</td></tr>
+<tr><td>trino-js-client</td><td><a href="https://github.com/trinodb/trino-js-client/issues/979">#979</a></td><td>Track the downstream move to @trinodb/trino-js-client</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>87d 6h</td></tr>
+<tr><td>trino-js-client</td><td><a href="https://github.com/trinodb/trino-js-client/issues/992">#992</a></td><td>Session statements are dropped when their iterator is never drained</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>62d 11h</td></tr>
+<tr><td>trino-js-client</td><td><a href="https://github.com/trinodb/trino-js-client/issues/993">#993</a></td><td>Columns omits typeSignature, and next() yields any</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>62d 11h</td></tr>
+<tr><td>trino-python-client</td><td><a href="https://github.com/trinodb/trino-python-client/issues/602">#602</a></td><td>SQLAlchemy bulk insert is executed per row</td><td><a href="https://github.com/varvarvarvar">varvarvarvar</a></td><td>213d 21h</td></tr>
+<tr><td>trino-python-client</td><td><a href="https://github.com/trinodb/trino-python-client/issues/643">#643</a></td><td>KerberosAuthentication default MUTUAL_REQUIRED always fails against Trino (no...</td><td><a href="https://github.com/aminghadersohi">aminghadersohi</a></td><td>64d 19h</td></tr>
+<tr><td>trino-python-client</td><td><a href="https://github.com/trinodb/trino-python-client/issues/644">#644</a></td><td>Final spooled segment is not acknowledged when reading stops at the last row</td><td><a href="https://github.com/aminghadersohi">aminghadersohi</a></td><td>64d 16h</td></tr>
+<tr><td>trino-python-client</td><td><a href="https://github.com/trinodb/trino-python-client/issues/649">#649</a></td><td>SQLAlchemy get_indexes returns no partition index when the schema name needs ...</td><td><a href="https://github.com/RaphaelFakhri">RaphaelFakhri</a></td><td>35d 22h</td></tr>
+<tr><td>trino-python-client</td><td><a href="https://github.com/trinodb/trino-python-client/issues/658">#658</a></td><td>Drop Python 3.9 from CI test matrix, add 3.14 and 3.15 instead</td><td><a href="https://github.com/azawlocki-sbdt">azawlocki-sbdt</a></td><td>3d 16h</td></tr>
+<tr><td>trino-query-ui</td><td><a href="https://github.com/trinodb/trino-query-ui/issues/91">#91</a></td><td>Format SQL ignores the selection</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>46d 3h</td></tr>
+<tr><td>trino-query-ui</td><td><a href="https://github.com/trinodb/trino-query-ui/issues/92">#92</a></td><td>Verify that formatting preserves the query tokens</td><td><a href="https://github.com/mosabua">mosabua</a></td><td>46d 2h</td></tr>
 </tbody>
 </table>
 
-[query](https://github.com/trinodb/reports/blob/437b97606c777d2315216a4384d9affb8e519f90/sql/repositories/03-unanswered-issues.sql)
+[query](https://github.com/trinodb/reports/blob/e8e31c0f65df91478d7649a9bc0b1991411abb66/sql/repositories/03-unanswered-issues.sql)
 
 ## First-time contributors
 
@@ -154,7 +154,7 @@ A quick first response keeps new people coming back. Thank them, and point them 
 </tbody>
 </table>
 
-[query](https://github.com/trinodb/reports/blob/437b97606c777d2315216a4384d9affb8e519f90/sql/repositories/04-first-time-contributors.sql)
+[query](https://github.com/trinodb/reports/blob/e8e31c0f65df91478d7649a9bc0b1991411abb66/sql/repositories/04-first-time-contributors.sql)
 
 ## Who reviews
 
@@ -166,8 +166,8 @@ When one person reviews almost everything, the repository stops when they're awa
 <tr><th>Repository</th><th style="text-align: right">Reviewed PRs</th><th style="text-align: right">Reviewers</th><th>Seen by the top reviewer</th><th>Top reviewers (PRs)</th></tr>
 </thead>
 <tbody>
-<tr><td>trino-gateway</td><td style="text-align: right">200</td><td style="text-align: right">33</td><td>47%</td><td>Chaho12 (93), mosabua (91), ebyhr (84), vishalya (27)</td></tr>
-<tr><td>trino-go-client</td><td style="text-align: right">58</td><td style="text-align: right">3</td><td>90%</td><td>nineinchnick (52), Flgado (10), slachiewicz (6)</td></tr>
+<tr><td>trino-gateway</td><td style="text-align: right">198</td><td style="text-align: right">32</td><td>47%</td><td>Chaho12 (93), mosabua (91), ebyhr (84), vishalya (27)</td></tr>
+<tr><td>trino-go-client</td><td style="text-align: right">56</td><td style="text-align: right">3</td><td>89%</td><td>nineinchnick (50), Flgado (10), slachiewicz (6)</td></tr>
 <tr><td>charts</td><td style="text-align: right">45</td><td style="text-align: right">5</td><td>93%</td><td>nineinchnick (42), wendigo (2), electrum (1), lozbrown (1)</td></tr>
 <tr><td>trino-python-client</td><td style="text-align: right">43</td><td style="text-align: right">11</td><td>44%</td><td>azawlocki-sbdt (19), hashhar (16), wendigo (15), damian3031 (5)</td></tr>
 <tr><td>trino-query-ui</td><td style="text-align: right">33</td><td style="text-align: right">3</td><td>61%</td><td>mosabua (20), koszti (16), wendigo (3)</td></tr>
@@ -177,6 +177,6 @@ When one person reviews almost everything, the repository stops when they're awa
 </tbody>
 </table>
 
-[query](https://github.com/trinodb/reports/blob/437b97606c777d2315216a4384d9affb8e519f90/sql/repositories/05-reviewers.sql)
+[query](https://github.com/trinodb/reports/blob/e8e31c0f65df91478d7649a9bc0b1991411abb66/sql/repositories/05-reviewers.sql)
 
-Generated on Sun Nov 29 06:16:01 UTC 2026
+Generated on Mon Nov 30 06:21:31 UTC 2026
