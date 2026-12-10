@@ -1,11 +1,11 @@
 -- Review comments of all pull requests.
--- parameters: since
+-- parameters: since, owner, repo, owner, repo
 MERGE INTO trinocicd.github.review_comments t
 USING (
     WITH cursor AS (
         SELECT CAST(coalesce(max(updated_at), CAST(? AS timestamp(3)), TIMESTAMP '2000-01-01') AS timestamp(3)) AS updated_at
         FROM trinocicd.github.review_comments
-        WHERE owner = 'trinodb' AND repo = 'trino'
+        WHERE owner = ? AND repo = ?
     ),
     fetched AS (
         SELECT
@@ -41,7 +41,7 @@ USING (
             reactions.total_count AS reactions_total_count,
             row_number() OVER (PARTITION BY id ORDER BY updated_at DESC) AS row_num
         FROM github.default.repos_owner_repo_pulls_comments_comment_id
-        WHERE owner = 'trinodb' AND repo = 'trino' AND per_page = 100
+        WHERE owner = ? AND repo = ? AND per_page = 100
             AND updated_at >= (SELECT updated_at FROM cursor)
     )
     SELECT *
