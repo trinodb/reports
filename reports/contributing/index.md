@@ -12,14 +12,14 @@ A response is the first review or comment from another person, or the merge. No 
 <tr><th>Author experience</th><th style="text-align: right">Pull requests</th><th>Merged</th><th>Closed without merging</th><th>Still open</th><th>No response</th><th>Median time to first response</th><th>Median time to merge</th><th>90% merged within</th></tr>
 </thead>
 <tbody>
-<tr><td>no merged PRs yet</td><td style="text-align: right">371</td><td>26%</td><td>47%</td><td>27%</td><td>39%</td><td>13h 36m</td><td>10d 14h</td><td>46d 1h</td></tr>
-<tr><td>1-9 merged PRs</td><td style="text-align: right">180</td><td>56%</td><td>28%</td><td>16%</td><td>15%</td><td>12h 24m</td><td>2d 15h</td><td>28d 17h</td></tr>
-<tr><td>10-99 merged PRs</td><td style="text-align: right">209</td><td>74%</td><td>14%</td><td>12%</td><td>8%</td><td>7h 18m</td><td>2d 5h</td><td>27d 13h</td></tr>
-<tr><td>100+ merged PRs</td><td style="text-align: right">1020</td><td>84%</td><td>10%</td><td>6%</td><td>7%</td><td>3h 14m</td><td>14h 39m</td><td>6d 1h</td></tr>
+<tr><td>no merged PRs yet</td><td style="text-align: right">371</td><td>26%</td><td>47%</td><td>27%</td><td>39%</td><td>14h 31m</td><td>10d 14h</td><td>46d 1h</td></tr>
+<tr><td>1-9 merged PRs</td><td style="text-align: right">180</td><td>56%</td><td>28%</td><td>16%</td><td>15%</td><td>12h 32m</td><td>2d 15h</td><td>28d 17h</td></tr>
+<tr><td>10-99 merged PRs</td><td style="text-align: right">209</td><td>74%</td><td>14%</td><td>12%</td><td>8%</td><td>7h 23m</td><td>2d 6h</td><td>27d 13h</td></tr>
+<tr><td>100+ merged PRs</td><td style="text-align: right">1020</td><td>84%</td><td>10%</td><td>6%</td><td>7%</td><td>3h 15m</td><td>14h 17m</td><td>6d 0h</td></tr>
 </tbody>
 </table>
 
-[query](https://github.com/trinodb/reports/blob/1f39a7514e02e478be0aa690aec72d6a942761fd/sql/contributing/01-what-to-expect.sql)
+[query](https://github.com/trinodb/reports/blob/4ef719ab6186bb34b09113aad75930d940a082e0/sql/contributing/01-what-to-expect.sql)
 
 ## Sign the CLA first
 
@@ -36,7 +36,7 @@ Pull requests without a signed CLA are never merged, and most get no response fr
 </tbody>
 </table>
 
-[query](https://github.com/trinodb/reports/blob/1f39a7514e02e478be0aa690aec72d6a942761fd/sql/contributing/02-sign-the-cla.sql)
+[query](https://github.com/trinodb/reports/blob/4ef719ab6186bb34b09113aad75930d940a082e0/sql/contributing/02-sign-the-cla.sql)
 
 ## Is it getting better for newcomers?
 
@@ -59,7 +59,7 @@ The last two quarters are not final: many of their pull requests are still open,
 </tbody>
 </table>
 
-[query](https://github.com/trinodb/reports/blob/1f39a7514e02e478be0aa690aec72d6a942761fd/sql/contributing/03-newcomers-trend.sql)
+[query](https://github.com/trinodb/reports/blob/4ef719ab6186bb34b09113aad75930d940a082e0/sql/contributing/03-newcomers-trend.sql)
 
 ## How long until a response, and until the merge?
 
@@ -83,7 +83,7 @@ Read a row like this: within 1 day, this share of first pull requests got a resp
 </tbody>
 </table>
 
-[query](https://github.com/trinodb/reports/blob/1f39a7514e02e478be0aa690aec72d6a942761fd/sql/contributing/04-how-long-it-takes.sql)
+[query](https://github.com/trinodb/reports/blob/4ef719ab6186bb34b09113aad75930d940a082e0/sql/contributing/04-how-long-it-takes.sql)
 
 ## Time to merge per quarter
 
@@ -127,7 +127,7 @@ First pull requests are those of authors with no merged pull request before. The
  2019-Q1        |    314 | 22h 38m | 7d 0h      |                  ────▒▒▒▒▒▒█▒▒▒▒───                |        32 | 2d 2h                
 (32 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/1f39a7514e02e478be0aa690aec72d6a942761fd/sql/contributing/05-time-to-merge-per-quarter.sql)
+[query](https://github.com/trinodb/reports/blob/4ef719ab6186bb34b09113aad75930d940a082e0/sql/contributing/05-time-to-merge-per-quarter.sql)
 
 ## Pull requests per quarter
 
@@ -137,7 +137,7 @@ When more people open pull requests but a smaller share is merged, reviewers can
 <pre><code>
     Quarter     | Opened | Authors | Merged | Still open |            Pull requests by size chart             
 ----------------+--------+---------+--------+------------+----------------------------------------------------
- 2026-Q4 so far |    890 |     171 | 60%    |        223 | ░░░░░░░░░░░░░░░░░░░░░░░▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▓▓▓▓▓█████  
+ 2026-Q4 so far |    891 |     171 | 60%    |        224 | ░░░░░░░░░░░░░░░░░░░░░░░▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▓▓▓▓▓█████  
  2026-Q3        |    856 |     179 | 62%    |         66 | ░░░░░░░░░░░░░░░░░░░░░░░▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▓▓▓▓█████    
  2026-Q2        |    690 |     139 | 68%    |         13 | ░░░░░░░░░░░░░░░░░░░▒▒▒▒▒▒▒▒▒▒▒▓▓▓█████             
  2026-Q1        |    594 |     112 | 67%    |         10 | ░░░░░░░░░░░░░░░░░░░░▒▒▒▒▒▒▒▓▓███                   
@@ -171,7 +171,7 @@ When more people open pull requests but a smaller share is merged, reviewers can
  2019-Q1        |    429 |      45 | 81%    |          0 | ░░░░░░░░░░░░░░▒▒▒▒▒▓▓██                            
 (32 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/1f39a7514e02e478be0aa690aec72d6a942761fd/sql/contributing/06-pull-requests-per-quarter.sql)
+[query](https://github.com/trinodb/reports/blob/4ef719ab6186bb34b09113aad75930d940a082e0/sql/contributing/06-pull-requests-per-quarter.sql)
 
 ## Do smaller pull requests merge faster?
 
@@ -188,16 +188,16 @@ Larger changes wait longer for the merge and are merged less often, most clearly
 <tr><td>first PRs</td><td>M</td><td style="text-align: right">101</td><td>34%</td><td>1d 15h</td><td>27d 12h</td><td>108d 15h</td></tr>
 <tr><td>first PRs</td><td>L</td><td style="text-align: right">29</td><td>31%</td><td>17h 53m</td><td>28d 16h</td><td>169d 10h</td></tr>
 <tr><td>first PRs</td><td>XL</td><td style="text-align: right">39</td><td>10%</td><td>4d 11h</td><td>103d 7h</td><td>124d 20h</td></tr>
-<tr><td>authors with merged PRs</td><td>XS</td><td style="text-align: right">371</td><td>91%</td><td>1h 09m</td><td>4h 47m</td><td>2d 8h</td></tr>
-<tr><td>authors with merged PRs</td><td>S</td><td style="text-align: right">743</td><td>87%</td><td>2h 07m</td><td>14h 08m</td><td>6d 21h</td></tr>
-<tr><td>authors with merged PRs</td><td>M</td><td style="text-align: right">580</td><td>78%</td><td>5h 42m</td><td>1d 8h</td><td>18d 8h</td></tr>
-<tr><td>authors with merged PRs</td><td>L</td><td style="text-align: right">161</td><td>66%</td><td>9h 14m</td><td>2d 0h</td><td>28d 5h</td></tr>
-<tr><td>authors with merged PRs</td><td>XL</td><td style="text-align: right">182</td><td>62%</td><td>19h 04m</td><td>5d 15h</td><td>74d 22h</td></tr>
+<tr><td>authors with merged PRs</td><td>XS</td><td style="text-align: right">371</td><td>91%</td><td>1h 05m</td><td>4h 47m</td><td>2d 7h</td></tr>
+<tr><td>authors with merged PRs</td><td>S</td><td style="text-align: right">743</td><td>87%</td><td>2h 07m</td><td>13h 45m</td><td>6d 20h</td></tr>
+<tr><td>authors with merged PRs</td><td>M</td><td style="text-align: right">580</td><td>78%</td><td>5h 54m</td><td>1d 8h</td><td>18d 19h</td></tr>
+<tr><td>authors with merged PRs</td><td>L</td><td style="text-align: right">161</td><td>66%</td><td>9h 22m</td><td>2d 0h</td><td>28d 5h</td></tr>
+<tr><td>authors with merged PRs</td><td>XL</td><td style="text-align: right">182</td><td>62%</td><td>18h 45m</td><td>5d 18h</td><td>74d 22h</td></tr>
 <tr><td>authors with merged PRs</td><td></td><td style="text-align: right">16</td><td>94%</td><td>4h 47m</td><td>1d 19h</td><td>3d 11h</td></tr>
 </tbody>
 </table>
 
-[query](https://github.com/trinodb/reports/blob/1f39a7514e02e478be0aa690aec72d6a942761fd/sql/contributing/07-size.sql)
+[query](https://github.com/trinodb/reports/blob/4ef719ab6186bb34b09113aad75930d940a082e0/sql/contributing/07-size.sql)
 
 ## What happens to pull requests that are not merged?
 
@@ -213,7 +213,7 @@ No CLA and No response count the not merged pull requests without a signed CLA, 
  100+ merged PRs   |        226 | 15%        | █████▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒░░░░░  | 15%   | 69%    | 15%  | 1%     | 42%         
 (4 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/1f39a7514e02e478be0aa690aec72d6a942761fd/sql/contributing/08-not-merged.sql)
+[query](https://github.com/trinodb/reports/blob/4ef719ab6186bb34b09113aad75930d940a082e0/sql/contributing/08-not-merged.sql)
 
 ## How fast do authors answer reviews?
 
@@ -227,7 +227,7 @@ This is the pace reviewers are used to: most authors answer within a day. An ans
 <tbody>
 <tr><td>within 1 hour</td><td style="text-align: right">168</td><td>20%</td><td style="text-align: right">985</td><td>31%</td></tr>
 <tr><td>1 to 4 hours</td><td style="text-align: right">133</td><td>37%</td><td style="text-align: right">586</td><td>50%</td></tr>
-<tr><td>4 hours to 1 day</td><td style="text-align: right">238</td><td>66%</td><td style="text-align: right">923</td><td>79%</td></tr>
+<tr><td>4 hours to 1 day</td><td style="text-align: right">238</td><td>66%</td><td style="text-align: right">924</td><td>79%</td></tr>
 <tr><td>1 to 2 days</td><td style="text-align: right">77</td><td>75%</td><td style="text-align: right">195</td><td>85%</td></tr>
 <tr><td>2 days to 1 week</td><td style="text-align: right">94</td><td>87%</td><td style="text-align: right">286</td><td>94%</td></tr>
 <tr><td>1 to 2 weeks</td><td style="text-align: right">55</td><td>93%</td><td style="text-align: right">82</td><td>97%</td></tr>
@@ -236,7 +236,7 @@ This is the pace reviewers are used to: most authors answer within a day. An ans
 </tbody>
 </table>
 
-[query](https://github.com/trinodb/reports/blob/1f39a7514e02e478be0aa690aec72d6a942761fd/sql/contributing/09-author-response.sql)
+[query](https://github.com/trinodb/reports/blob/4ef719ab6186bb34b09113aad75930d940a082e0/sql/contributing/09-author-response.sql)
 
 ## Where is review help needed?
 
@@ -248,18 +248,18 @@ Reviewers: the areas on top have the most pull requests that nobody answered yet
 <tr><th>Area</th><th style="text-align: right">Open</th><th style="text-align: right">Open without response</th><th style="text-align: right">Opened in 12 months</th><th>Merged</th><th>No response</th><th>Median time to first response</th><th>Median time to merge</th></tr>
 </thead>
 <tbody>
-<tr><td>docs</td><td style="text-align: right">101</td><td style="text-align: right">33</td><td style="text-align: right">395</td><td>55%</td><td>15%</td><td>14h 36m</td><td>4d 1h</td></tr>
-<tr><td>(no area label)</td><td style="text-align: right">87</td><td style="text-align: right">27</td><td style="text-align: right">1033</td><td>82%</td><td>7%</td><td>2h 20m</td><td>13h 03m</td></tr>
+<tr><td>docs</td><td style="text-align: right">101</td><td style="text-align: right">33</td><td style="text-align: right">395</td><td>55%</td><td>15%</td><td>14h 24m</td><td>4d 6h</td></tr>
+<tr><td>(no area label)</td><td style="text-align: right">87</td><td style="text-align: right">27</td><td style="text-align: right">1033</td><td>82%</td><td>7%</td><td>2h 14m</td><td>12h 58m</td></tr>
 <tr><td>iceberg</td><td style="text-align: right">47</td><td style="text-align: right">8</td><td style="text-align: right">406</td><td>78%</td><td>6%</td><td>5h 07m</td><td>1d 3h</td></tr>
-<tr><td>hive</td><td style="text-align: right">24</td><td style="text-align: right">6</td><td style="text-align: right">152</td><td>72%</td><td>11%</td><td>4h 08m</td><td>1d 16h</td></tr>
+<tr><td>hive</td><td style="text-align: right">24</td><td style="text-align: right">6</td><td style="text-align: right">152</td><td>72%</td><td>11%</td><td>4h 11m</td><td>1d 17h</td></tr>
 <tr><td>lakehouse</td><td style="text-align: right">11</td><td style="text-align: right">3</td><td style="text-align: right">44</td><td>59%</td><td>11%</td><td>10h 44m</td><td>3d 5h</td></tr>
 <tr><td>kafka</td><td style="text-align: right">2</td><td style="text-align: right">2</td><td style="text-align: right">13</td><td>62%</td><td>23%</td><td>15h 04m</td><td>13d 16h</td></tr>
-<tr><td>(many areas)</td><td style="text-align: right">10</td><td style="text-align: right">2</td><td style="text-align: right">127</td><td>69%</td><td>8%</td><td>8h 34m</td><td>2d 1h</td></tr>
+<tr><td>(many areas)</td><td style="text-align: right">10</td><td style="text-align: right">2</td><td style="text-align: right">127</td><td>69%</td><td>8%</td><td>8h 26m</td><td>2d 1h</td></tr>
 <tr><td>pinot</td><td style="text-align: right">3</td><td style="text-align: right">2</td><td style="text-align: right">12</td><td>75%</td><td>8%</td><td>4h 57m</td><td>19h 10m</td></tr>
 <tr><td>clickhouse</td><td style="text-align: right">3</td><td style="text-align: right">2</td><td style="text-align: right">21</td><td>76%</td><td>5%</td><td>4h 18m</td><td>12h 35m</td></tr>
 <tr><td>hudi</td><td style="text-align: right">4</td><td style="text-align: right">1</td><td style="text-align: right">11</td><td>45%</td><td>18%</td><td>6h 59m</td><td>3d 19h</td></tr>
 <tr><td>ui</td><td style="text-align: right">5</td><td style="text-align: right">1</td><td style="text-align: right">64</td><td>80%</td><td>8%</td><td>6h 59m</td><td>22h 46m</td></tr>
-<tr><td>delta-lake</td><td style="text-align: right">8</td><td style="text-align: right">1</td><td style="text-align: right">120</td><td>87%</td><td>4%</td><td>5h 35m</td><td>2d 5h</td></tr>
+<tr><td>delta-lake</td><td style="text-align: right">8</td><td style="text-align: right">1</td><td style="text-align: right">120</td><td>87%</td><td>4%</td><td>5h 40m</td><td>2d 5h</td></tr>
 <tr><td>faker</td><td style="text-align: right">1</td><td style="text-align: right">1</td><td style="text-align: right">31</td><td>45%</td><td>42%</td><td>2h 05m</td><td>2d 2h</td></tr>
 <tr><td>redshift</td><td style="text-align: right">4</td><td style="text-align: right">1</td><td style="text-align: right">27</td><td>78%</td><td>11%</td><td>1h 45m</td><td>19h 37m</td></tr>
 <tr><td>sqlserver</td><td style="text-align: right">2</td><td style="text-align: right">0</td><td style="text-align: right">13</td><td>100%</td><td>0%</td><td>8h 07m</td><td>22h 38m</td></tr>
@@ -274,7 +274,7 @@ Reviewers: the areas on top have the most pull requests that nobody answered yet
 </tbody>
 </table>
 
-[query](https://github.com/trinodb/reports/blob/1f39a7514e02e478be0aa690aec72d6a942761fd/sql/contributing/10-review-help-needed.sql)
+[query](https://github.com/trinodb/reports/blob/4ef719ab6186bb34b09113aad75930d940a082e0/sql/contributing/10-review-help-needed.sql)
 
 ## Where is the focus?
 
@@ -303,15 +303,15 @@ The chart has one character per month, oldest on the left, and each row has its 
  elasticsearch   |   20 | 1%    |      11 | ▂.▅█▂▂.▂▄▄▄▄    
  ignite          |   19 | 1%    |      16 | ▃▃.▆██▃█▆▃.▆    
  cassandra       |   17 | 1%    |      12 | ..▂█▄▆▆▂...▆    
- sqlserver       |   16 | 1%    |      10 | ..▃▆█▆▆▃█.▆.    
  pinot           |   16 | 1%    |       9 | ▂▄▂▄▂▂.▂▂.▄█    
+ sqlserver       |   16 | 1%    |      10 | ..▃▆█▆▆▃█.▆.    
  oracle          |   15 | 0%    |      11 | ▂▂.▄...█▂▄▂▆    
  kafka           |   15 | 0%    |       9 | ▂.▇..▄.▂..█▄    
  opensearch      |   14 | 0%    |       8 | ▂▂▂▂█..▂▂▂▄▂    
  mysql           |   12 | 0%    |       7 | ▄█▄█..█▄.█.▄    
 (25 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/1f39a7514e02e478be0aa690aec72d6a942761fd/sql/contributing/11-focus-areas.sql)
+[query](https://github.com/trinodb/reports/blob/4ef719ab6186bb34b09113aad75930d940a082e0/sql/contributing/11-focus-areas.sql)
 
 ## Where does the code change?
 
@@ -339,8 +339,8 @@ The chart has one character per month, oldest on the left, and each row has its 
  testing/trino-testing-containers     |      92 | 2%    |      12 | ▁▁▂▄▁▄▄█▅▅█▅    
  lib/trino-orc                        |      90 | 2%    |      14 | ▃▁▂▂▃▅▂█▂▁▄▂    
  client/trino-client                  |      87 | 2%    |      11 | ▄▆▅▅▇█▅▅.▁▅▇    
- plugin/trino-faker                   |      85 | 2%    |      10 | ▁▁▁▁▂▁▂▁.▁▂█    
  client/trino-jdbc                    |      85 | 2%    |      12 | ▂▁█▃▄▇▃▄▁▁█▂    
+ plugin/trino-faker                   |      85 | 2%    |      10 | ▁▁▁▁▂▁▂▁.▁▂█    
  lib/trino-hive-formats               |      84 | 2%    |      11 | ▃▁▃▃▃█▄█▂▂▄▆    
  core/trino-parser                    |      83 | 2%    |      15 | ▂▄▂▄▅██▅▂▂▇█    
  plugin/trino-postgresql              |      77 | 2%    |      17 | ▄▂▄▅▄██▄▂▄▅▃    
@@ -348,7 +348,7 @@ The chart has one character per month, oldest on the left, and each row has its 
  plugin/trino-mongodb                 |      71 | 2%    |      15 | ▇▂▃▅▂▄█▃▂▃▄▆    
 (25 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/1f39a7514e02e478be0aa690aec72d6a942761fd/sql/contributing/12-code-changes.sql)
+[query](https://github.com/trinodb/reports/blob/4ef719ab6186bb34b09113aad75930d940a082e0/sql/contributing/12-code-changes.sql)
 
 ## How many pull requests do people open?
 
@@ -363,11 +363,11 @@ If you plan a bigger change, start with a small one to learn how the review work
  3 to 4                   |      51 | 12%        | ████                 |           163 | 5%               | ██                   | 67%            
  5 to 9                   |      36 | 8%         | ███                  |           234 | 7%               | ███                  | 86%            
  10 to 19                 |      19 | 4%         | ██                   |           251 | 8%               | ███                  | 95%            
- 20 to 49                 |      12 | 3%         | █                    |           352 | 11%              | ████                 | 92%            
+ 20 to 49                 |      12 | 3%         | █                    |           353 | 11%              | ████                 | 92%            
  50 or more               |      10 | 2%         | █                    |          1788 | 57%              | ████████████████████ | 100%           
 (7 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/1f39a7514e02e478be0aa690aec72d6a942761fd/sql/contributing/13-prs-per-author.sql)
+[query](https://github.com/trinodb/reports/blob/4ef719ab6186bb34b09113aad75930d940a082e0/sql/contributing/13-prs-per-author.sql)
 
 ## When are reviewers active?
 
@@ -377,15 +377,15 @@ Most reviews happen on weekdays, so a pull request opened on a Friday or a weeke
 <pre><code>
     Day    | 00    03    06    09    12    15    18    21 UTC | PRs opened | Median time to first response | Responded within a day 
 -----------+--------------------------------------------------+------------+-------------------------------+------------------------
- Monday    | ░░░░░░░░░░▒▒▓▓▓▓██▓▓▓▓▓▓██▒▒▓▓▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒░░ |        387 | 2h 28m                        | 77%                    
- Tuesday   | ▒▒░░░░░░▒▒▒▒▒▒████████▓▓██▓▓▓▓▓▓▓▓▓▓▒▒▒▒▒▒▒▒▒▒▒▒ |        395 | 3h 06m                        | 75%                    
- Wednesday | ░░░░░░░░▒▒▓▓▓▓▓▓████▓▓▓▓██▓▓▓▓▓▓▓▓▒▒▒▒▓▓▓▓▒▒▒▒▒▒ |        463 | 2h 45m                        | 75%                    
- Thursday  | ▒▒░░▒▒▒▒▒▒▒▒██▓▓▓▓██▓▓▓▓▓▓▒▒▓▓▒▒▓▓▒▒▒▒▒▒▒▒▒▒▒▒░░ |        407 | 3h 35m                        | 76%                    
- Friday    | ▒▒░░░░▒▒▓▓▓▓▓▓▒▒▓▓██▓▓▒▒▒▒▓▓▒▒▓▓▒▒▒▒▒▒▒▒▒▒░░░░░░ |        424 | 2h 24m                        | 67%                    
+ Monday    | ░░░░░░░░░░▒▒▓▓▓▓██▓▓▓▓▓▓██▒▒▓▓▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒░░ |        387 | 2h 25m                        | 77%                    
+ Tuesday   | ▒▒░░░░░░▒▒▒▒▒▒████████▓▓██▓▓▓▓▓▓▓▓▓▓▒▒▒▒▒▒▒▒▒▒▒▒ |        395 | 3h 08m                        | 75%                    
+ Wednesday | ░░░░░░░░▒▒▓▓▓▓▓▓████▓▓▓▓██▓▓▓▓▓▓▓▓▒▒▒▒▓▓▓▓▒▒▒▒▒▒ |        463 | 2h 39m                        | 75%                    
+ Thursday  | ▒▒░░▒▒▒▒▒▒▒▒██▓▓▓▓██▓▓▓▓▓▓▒▒▓▓▒▒▓▓▒▒▒▒▒▒▒▒▒▒▒▒░░ |        407 | 3h 26m                        | 76%                    
+ Friday    | ▒▒░░░░▒▒▓▓▓▓▓▓▒▒▓▓██▓▓▒▒▒▒▓▓▒▒▓▓▒▒▒▒▒▒▒▒▒▒░░░░░░ |        424 | 2h 28m                        | 67%                    
  Saturday  | ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ |        141 | 1d 5h                         | 39%                    
- Sunday    | ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ |        131 | 19h 39m                       | 53%                    
+ Sunday    | ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ |        131 | 19h 34m                       | 53%                    
 (7 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/1f39a7514e02e478be0aa690aec72d6a942761fd/sql/contributing/14-when-reviewers-are-active.sql)
+[query](https://github.com/trinodb/reports/blob/4ef719ab6186bb34b09113aad75930d940a082e0/sql/contributing/14-when-reviewers-are-active.sql)
 
-Generated on Thu Dec 10 06:17:59 UTC 2026
+Generated on Thu Dec 10 10:32:15 UTC 2026
