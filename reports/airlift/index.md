@@ -10,20 +10,20 @@ A repository with many open pull requests or issues, or a slow first response, n
 <pre><code>
   Repository   | People | PRs | Merged | First response | Open PRs | Issues | Open issues | Bot PRs / open | PRs per month, 24 months chart 
 ---------------+--------+-----+--------+----------------+----------+--------+-------------+----------------+--------------------------------
- airlift       |     50 | 347 |    268 | 6h 30m         |       66 |     14 |          69 | 256 / 0        | ▃▄▃▁▁▁▂▂▄▄▄▅▆▃█▁▄█▅▃▅▄▆▃       
- regulator     |      4 | 331 |    323 | 11d 1h         |        0 |      1 |           0 | 0 / 0          | ..................▁.▁▃█▂       
- aircompressor |     36 |  49 |     37 | 16h 28m        |       13 |     11 |          24 | 75 / 1         | ..▁▁.▂.....▅▂▅▁.▁▂▂.▅█▄▂       
+ airlift       |     50 | 347 |    268 | 6h 18m         |       66 |     14 |          69 | 256 / 0        | ▃▄▃▁▁▁▂▂▄▄▄▅▆▃█▁▄█▅▃▅▄▆▃       
+ regulator     |      4 | 338 |    328 | 11d 1h         |        2 |      1 |           0 | 0 / 0          | ..................▁.▁▃█▂       
+ aircompressor |     36 |  49 |     37 | 16h 28m        |       13 |     11 |          24 | 76 / 1         | ..▁▁.▂.....▅▂▅▁.▁▂▂.▅█▄▂       
  airbase       |     12 |  43 |     39 | 15m 54s        |        4 |     11 |          13 | 431 / 2        | ▁▂▂.▁▁█▅▂▆▁▁▅.▂▃▅▅▁▅▂▅▁█       
  slice         |     10 |  39 |     32 | 10h 28m        |        1 |      0 |           1 | 0 / 0          | .▁...▂.▁....▂▂▄▂..▂▁▂▂▃█       
  airstyle      |      5 |  26 |     26 | 9h 40m         |        0 |      2 |           1 | 0 / 0          | ................█▁▁.....       
- classfile     |      3 |  22 |     18 | 12h 14m        |        3 |      2 |           2 | 26 / 1         | ....................▁.▃█       
+ classfile     |      3 |  23 |     20 | 12h 14m        |        1 |      2 |           1 | 26 / 0         | ....................▁.▃█       
  zest          |      7 |  19 |     13 | 5h 14m         |        6 |      0 |           0 | 41 / 1         | ...................▃▁█.▇       
  launcher      |     11 |  15 |     11 | 52m 34s        |        0 |      0 |           0 | 37 / 0         | ▂▄.▄.▄.▂▄▇▄▂.▄.▂.▂▄█▂▄▂.       
  vthreadtime   |      4 |   9 |      7 | 1d 13h         |        0 |      1 |           0 | 47 / 0         | ..................▂..██.       
  provisio      |      7 |   9 |      9 | 1h 30m         |        0 |      0 |          10 | 47 / 5         | ................▃▆█..▃▆.       
 (11 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/8574294a00b5b5b09293ab434de98cad8a39487d/sql/airlift/01-activity.sql)
+[query](https://github.com/trinodb/reports/blob/0415c30b4ee91975609c9ec913d121db70975026/sql/airlift/01-activity.sql)
 
 ## Open pull requests
 
@@ -35,39 +35,39 @@ Merge or close approved pull requests, answer the ones without a response, and a
 <tr><th>Repository</th><th>PR</th><th>Title</th><th>Author</th><th>Open for</th><th>Review</th><th>Last response</th></tr>
 </thead>
 <tbody>
-<tr><td>airbase</td><td><a href="https://github.com/airlift/airbase/pull/270">#270</a></td><td>Docker container builder/publish for Airlift</td><td><a href="https://github.com/Randgalt">Randgalt</a></td><td>1962d 3h</td><td>no response</td><td></td></tr>
-<tr><td>airbase</td><td><a href="https://github.com/airlift/airbase/pull/394">#394</a></td><td>Load junit-extensions for surefire tests</td><td><a href="https://github.com/findepi">findepi</a></td><td>1048d 17h</td><td>commented</td><td>383d 20h</td></tr>
-<tr><td>airbase</td><td><a href="https://github.com/airlift/airbase/pull/1409">#1409</a></td><td>Add dependabot cooldown</td><td><a href="https://github.com/findepi">findepi</a></td><td>65d 22h</td><td>changes requested</td><td>65d 15h</td></tr>
-<tr><td>airbase</td><td><a href="https://github.com/airlift/airbase/pull/1350">#1350</a></td><td>Move checkstyle cache to project root directory</td><td><a href="https://github.com/wendigo">wendigo</a></td><td>115d 15h</td><td>commented</td><td>9d 5h</td></tr>
-<tr><td>aircompressor</td><td><a href="https://github.com/airlift/aircompressor/pull/155">#155</a></td><td>Add zlib decompressor</td><td><a href="https://github.com/electrum">electrum</a></td><td>1510d 7h</td><td>approved</td><td>725d 4h</td></tr>
-<tr><td>aircompressor</td><td><a href="https://github.com/airlift/aircompressor/pull/394">#394</a></td><td>Remove bundled PPC64LE native libraries</td><td><a href="https://github.com/wendigo">wendigo</a></td><td>54d 11h</td><td>approved</td><td>31d 9h</td></tr>
-<tr><td>aircompressor</td><td><a href="https://github.com/airlift/aircompressor/pull/142">#142</a></td><td>Add support for LZ4 frame format</td><td><a href="https://github.com/findepi">findepi</a></td><td>1712d 14h</td><td>no response</td><td></td></tr>
-<tr><td>aircompressor</td><td><a href="https://github.com/airlift/aircompressor/pull/302">#302</a></td><td>Fix out-of-bounds read in ZstdIncrementalFrameDecompressor</td><td><a href="https://github.com/Marcono1234">Marcono1234</a></td><td>552d 16h</td><td>no response</td><td></td></tr>
-<tr><td>aircompressor</td><td><a href="https://github.com/airlift/aircompressor/pull/399">#399</a></td><td>[1/4] Fix compression buffer safety and resource lifetimes</td><td><a href="https://github.com/wendigo">wendigo</a></td><td>52d 11h</td><td>no response</td><td></td></tr>
-<tr><td>aircompressor</td><td><a href="https://github.com/airlift/aircompressor/pull/400">#400</a></td><td>[2/4] Allow safepoints during long native codec and hash calls</td><td><a href="https://github.com/wendigo">wendigo</a></td><td>52d 11h</td><td>no response</td><td></td></tr>
-<tr><td>aircompressor</td><td><a href="https://github.com/airlift/aircompressor/pull/401">#401</a></td><td>[3/4] Reuse staging buffers and avoid copies for simple heap blocks</td><td><a href="https://github.com/wendigo">wendigo</a></td><td>52d 11h</td><td>no response</td><td></td></tr>
-<tr><td>aircompressor</td><td><a href="https://github.com/airlift/aircompressor/pull/445">#445</a></td><td>Report malformed zstd headers and tables as MalformedInputException</td><td><a href="https://github.com/Beehtrix">Beehtrix</a></td><td>1d 17h</td><td>no response</td><td></td></tr>
-<tr><td>airlift</td><td><a href="https://github.com/airlift/airlift/pull/843">#843</a></td><td>Add additional JAX-RS tests</td><td><a href="https://github.com/electrum">electrum</a></td><td>2425d 11h</td><td>approved</td><td>1868d 7h</td></tr>
-<tr><td>airlift</td><td><a href="https://github.com/airlift/airlift/pull/1207">#1207</a></td><td>Config option to enable setting IP_TOS on the http client socket</td><td><a href="https://github.com/wenjianhn">wenjianhn</a></td><td>909d 17h</td><td>approved</td><td>865d 15h</td></tr>
-<tr><td>airlift</td><td><a href="https://github.com/airlift/airlift/pull/1165">#1165</a></td><td>Fix HTTP request builder setHeader case sensitivity</td><td><a href="https://github.com/findepi">findepi</a></td><td>946d 20h</td><td>approved</td><td>781d 20h</td></tr>
-<tr><td>airlift</td><td><a href="https://github.com/airlift/airlift/pull/2227">#2227</a></td><td>Add AsyncBodyGenerator to HTTP client</td><td><a href="https://github.com/wendigo">wendigo</a></td><td>37d 13h</td><td>approved</td><td>36d 21h</td></tr>
-<tr><td>airlift</td><td><a href="https://github.com/airlift/airlift/pull/2104">#2104</a></td><td>[MCP] Introduce an MCP Client</td><td><a href="https://github.com/Randgalt">Randgalt</a></td><td>121d 21h</td><td>approved</td><td>24d 8h</td></tr>
-<tr><td>airlift</td><td><a href="https://github.com/airlift/airlift/pull/2278">#2278</a></td><td>Revert "Share secrets plugin class loaders across bootstraps"</td><td><a href="https://github.com/wendigo">wendigo</a></td><td>17d 16h</td><td>approved</td><td>17d 14h</td></tr>
-<tr><td>airlift</td><td><a href="https://github.com/airlift/airlift/pull/2270">#2270</a></td><td>Keep header API keys within the origin on redirects</td><td><a href="https://github.com/nineinchnick">nineinchnick</a></td><td>22d 19h</td><td>approved</td><td>10d 16h</td></tr>
-<tr><td>airlift</td><td><a href="https://github.com/airlift/airlift/pull/329">#329</a></td><td>enable pre-authentication for spengo</td><td><a href="https://github.com/zhenyuy-fb">zhenyuy-fb</a></td><td>4197d 5h</td><td>no response</td><td></td></tr>
-<tr><td>classfile</td><td><a href="https://github.com/airlift/classfile/pull/43">#43</a></td><td>Improve reflective constructor matching</td><td><a href="https://github.com/wendigo">wendigo</a></td><td>1d 21h</td><td>approved</td><td>5h 55m</td></tr>
-<tr><td>classfile</td><td><a href="https://github.com/airlift/classfile/pull/49">#49</a></td><td>Add CompilationLimitException for size and complexity limits</td><td><a href="https://github.com/wendigo">wendigo</a></td><td>9h 49m</td><td>approved</td><td>5h 53m</td></tr>
-<tr><td>classfile</td><td><a href="https://github.com/airlift/classfile/pull/50">#50</a></td><td>Split large if trees and report classfile limits</td><td><a href="https://github.com/wendigo">wendigo</a></td><td>9h 03m</td><td>changes requested</td><td>5h 47m</td></tr>
-<tr><td>zest</td><td><a href="https://github.com/airlift/zest/pull/36">#36</a></td><td>Add binder attributes set with Guice.withAttribute</td><td><a href="https://github.com/Randgalt">Randgalt</a></td><td>54d 18h</td><td>no response</td><td></td></tr>
-<tr><td>zest</td><td><a href="https://github.com/airlift/zest/pull/38">#38</a></td><td>Add @EmptyIfUnbound for optional injection of unbound types</td><td><a href="https://github.com/Randgalt">Randgalt</a></td><td>49d 20h</td><td>no response</td><td></td></tr>
-<tr><td>zest</td><td><a href="https://github.com/airlift/zest/pull/34">#34</a></td><td>Add @BoundFor, a binding qualifier that takes a class</td><td><a href="https://github.com/Randgalt">Randgalt</a></td><td>54d 19h</td><td>commented</td><td>54d 18h</td></tr>
-<tr><td>zest</td><td><a href="https://github.com/airlift/zest/pull/33">#33</a></td><td>Add Binder.rebind() for replacing an existing binding</td><td><a href="https://github.com/Randgalt">Randgalt</a></td><td>54d 20h</td><td>commented</td><td>54d 17h</td></tr>
-<tr><td>zest</td><td><a href="https://github.com/airlift/zest/pull/32">#32</a></td><td>Add DynamicProvider, a provider with an injected @Provides method</td><td><a href="https://github.com/Randgalt">Randgalt</a></td><td>54d 21h</td><td>commented</td><td>53d 10h</td></tr>
-<tr><td>zest</td><td><a href="https://github.com/airlift/zest/pull/35">#35</a></td><td>Add Binder.asSingleton() and SingletonModule</td><td><a href="https://github.com/Randgalt">Randgalt</a></td><td>54d 19h</td><td>commented</td><td>51d 11h</td></tr>
+<tr><td>airbase</td><td><a href="https://github.com/airlift/airbase/pull/270">#270</a></td><td>Docker container builder/publish for Airlift</td><td><a href="https://github.com/Randgalt">Randgalt</a></td><td>1963d 3h</td><td>no response</td><td></td></tr>
+<tr><td>airbase</td><td><a href="https://github.com/airlift/airbase/pull/394">#394</a></td><td>Load junit-extensions for surefire tests</td><td><a href="https://github.com/findepi">findepi</a></td><td>1049d 17h</td><td>commented</td><td>384d 20h</td></tr>
+<tr><td>airbase</td><td><a href="https://github.com/airlift/airbase/pull/1409">#1409</a></td><td>Add dependabot cooldown</td><td><a href="https://github.com/findepi">findepi</a></td><td>66d 22h</td><td>changes requested</td><td>66d 15h</td></tr>
+<tr><td>airbase</td><td><a href="https://github.com/airlift/airbase/pull/1350">#1350</a></td><td>Move checkstyle cache to project root directory</td><td><a href="https://github.com/wendigo">wendigo</a></td><td>116d 15h</td><td>commented</td><td>10d 5h</td></tr>
+<tr><td>aircompressor</td><td><a href="https://github.com/airlift/aircompressor/pull/155">#155</a></td><td>Add zlib decompressor</td><td><a href="https://github.com/electrum">electrum</a></td><td>1511d 7h</td><td>approved</td><td>726d 4h</td></tr>
+<tr><td>aircompressor</td><td><a href="https://github.com/airlift/aircompressor/pull/394">#394</a></td><td>Remove bundled PPC64LE native libraries</td><td><a href="https://github.com/wendigo">wendigo</a></td><td>55d 11h</td><td>approved</td><td>32d 9h</td></tr>
+<tr><td>aircompressor</td><td><a href="https://github.com/airlift/aircompressor/pull/142">#142</a></td><td>Add support for LZ4 frame format</td><td><a href="https://github.com/findepi">findepi</a></td><td>1713d 14h</td><td>no response</td><td></td></tr>
+<tr><td>aircompressor</td><td><a href="https://github.com/airlift/aircompressor/pull/302">#302</a></td><td>Fix out-of-bounds read in ZstdIncrementalFrameDecompressor</td><td><a href="https://github.com/Marcono1234">Marcono1234</a></td><td>553d 16h</td><td>no response</td><td></td></tr>
+<tr><td>aircompressor</td><td><a href="https://github.com/airlift/aircompressor/pull/399">#399</a></td><td>[1/4] Fix compression buffer safety and resource lifetimes</td><td><a href="https://github.com/wendigo">wendigo</a></td><td>53d 11h</td><td>no response</td><td></td></tr>
+<tr><td>aircompressor</td><td><a href="https://github.com/airlift/aircompressor/pull/400">#400</a></td><td>[2/4] Allow safepoints during long native codec and hash calls</td><td><a href="https://github.com/wendigo">wendigo</a></td><td>53d 11h</td><td>no response</td><td></td></tr>
+<tr><td>aircompressor</td><td><a href="https://github.com/airlift/aircompressor/pull/401">#401</a></td><td>[3/4] Reuse staging buffers and avoid copies for simple heap blocks</td><td><a href="https://github.com/wendigo">wendigo</a></td><td>53d 11h</td><td>no response</td><td></td></tr>
+<tr><td>aircompressor</td><td><a href="https://github.com/airlift/aircompressor/pull/445">#445</a></td><td>Report malformed zstd headers and tables as MalformedInputException</td><td><a href="https://github.com/Beehtrix">Beehtrix</a></td><td>2d 17h</td><td>no response</td><td></td></tr>
+<tr><td>airlift</td><td><a href="https://github.com/airlift/airlift/pull/843">#843</a></td><td>Add additional JAX-RS tests</td><td><a href="https://github.com/electrum">electrum</a></td><td>2426d 11h</td><td>approved</td><td>1869d 7h</td></tr>
+<tr><td>airlift</td><td><a href="https://github.com/airlift/airlift/pull/1207">#1207</a></td><td>Config option to enable setting IP_TOS on the http client socket</td><td><a href="https://github.com/wenjianhn">wenjianhn</a></td><td>910d 17h</td><td>approved</td><td>866d 15h</td></tr>
+<tr><td>airlift</td><td><a href="https://github.com/airlift/airlift/pull/1165">#1165</a></td><td>Fix HTTP request builder setHeader case sensitivity</td><td><a href="https://github.com/findepi">findepi</a></td><td>947d 20h</td><td>approved</td><td>782d 20h</td></tr>
+<tr><td>airlift</td><td><a href="https://github.com/airlift/airlift/pull/2227">#2227</a></td><td>Add AsyncBodyGenerator to HTTP client</td><td><a href="https://github.com/wendigo">wendigo</a></td><td>38d 13h</td><td>approved</td><td>37d 21h</td></tr>
+<tr><td>airlift</td><td><a href="https://github.com/airlift/airlift/pull/2104">#2104</a></td><td>[MCP] Introduce an MCP Client</td><td><a href="https://github.com/Randgalt">Randgalt</a></td><td>122d 21h</td><td>approved</td><td>25d 8h</td></tr>
+<tr><td>airlift</td><td><a href="https://github.com/airlift/airlift/pull/2278">#2278</a></td><td>Revert "Share secrets plugin class loaders across bootstraps"</td><td><a href="https://github.com/wendigo">wendigo</a></td><td>18d 16h</td><td>approved</td><td>18d 14h</td></tr>
+<tr><td>airlift</td><td><a href="https://github.com/airlift/airlift/pull/2270">#2270</a></td><td>Keep header API keys within the origin on redirects</td><td><a href="https://github.com/nineinchnick">nineinchnick</a></td><td>23d 19h</td><td>approved</td><td>11d 16h</td></tr>
+<tr><td>airlift</td><td><a href="https://github.com/airlift/airlift/pull/329">#329</a></td><td>enable pre-authentication for spengo</td><td><a href="https://github.com/zhenyuy-fb">zhenyuy-fb</a></td><td>4198d 5h</td><td>no response</td><td></td></tr>
+<tr><td>classfile</td><td><a href="https://github.com/airlift/classfile/pull/50">#50</a></td><td>Split large if trees and shard by constant-pool slots</td><td><a href="https://github.com/wendigo">wendigo</a></td><td>1d 9h</td><td>changes requested</td><td>7h 04m</td></tr>
+<tr><td>regulator</td><td><a href="https://github.com/airlift/regulator/pull/338">#338</a></td><td>Charge each measured group its fixed setup cost</td><td><a href="https://github.com/dain">dain</a></td><td>7h 54m</td><td>no response</td><td></td></tr>
+<tr><td>regulator</td><td><a href="https://github.com/airlift/regulator/pull/339">#339</a></td><td>Fix two memory-accounting gaps from the #331 review</td><td><a href="https://github.com/dain">dain</a></td><td>7h 54m</td><td>no response</td><td></td></tr>
+<tr><td>zest</td><td><a href="https://github.com/airlift/zest/pull/36">#36</a></td><td>Add binder attributes set with Guice.withAttribute</td><td><a href="https://github.com/Randgalt">Randgalt</a></td><td>55d 18h</td><td>no response</td><td></td></tr>
+<tr><td>zest</td><td><a href="https://github.com/airlift/zest/pull/38">#38</a></td><td>Add @EmptyIfUnbound for optional injection of unbound types</td><td><a href="https://github.com/Randgalt">Randgalt</a></td><td>50d 20h</td><td>no response</td><td></td></tr>
+<tr><td>zest</td><td><a href="https://github.com/airlift/zest/pull/34">#34</a></td><td>Add @BoundFor, a binding qualifier that takes a class</td><td><a href="https://github.com/Randgalt">Randgalt</a></td><td>55d 19h</td><td>commented</td><td>55d 19h</td></tr>
+<tr><td>zest</td><td><a href="https://github.com/airlift/zest/pull/33">#33</a></td><td>Add Binder.rebind() for replacing an existing binding</td><td><a href="https://github.com/Randgalt">Randgalt</a></td><td>55d 20h</td><td>commented</td><td>55d 17h</td></tr>
+<tr><td>zest</td><td><a href="https://github.com/airlift/zest/pull/32">#32</a></td><td>Add DynamicProvider, a provider with an injected @Provides method</td><td><a href="https://github.com/Randgalt">Randgalt</a></td><td>55d 21h</td><td>commented</td><td>54d 10h</td></tr>
+<tr><td>zest</td><td><a href="https://github.com/airlift/zest/pull/35">#35</a></td><td>Add Binder.asSingleton() and SingletonModule</td><td><a href="https://github.com/Randgalt">Randgalt</a></td><td>55d 19h</td><td>commented</td><td>52d 11h</td></tr>
 </tbody>
 </table>
 
-[query](https://github.com/trinodb/reports/blob/8574294a00b5b5b09293ab434de98cad8a39487d/sql/airlift/02-open-pull-requests.sql)
+[query](https://github.com/trinodb/reports/blob/0415c30b4ee91975609c9ec913d121db70975026/sql/airlift/02-open-pull-requests.sql)
 
 ## Issues without an answer
 
@@ -79,24 +79,23 @@ An answer, even a question or a label, tells the reporter that someone read it. 
 <tr><th>Repository</th><th>Issue</th><th>Title</th><th>Author</th><th>Open for</th></tr>
 </thead>
 <tbody>
-<tr><td>airbase</td><td><a href="https://github.com/airlift/airbase/issues/1120">#1120</a></td><td>Add checkstyle rule CommentsIndentation</td><td><a href="https://github.com/electrum">electrum</a></td><td>290d 22h</td></tr>
-<tr><td>airbase</td><td><a href="https://github.com/airlift/airbase/issues/1177">#1177</a></td><td>Add additional check style rules</td><td><a href="https://github.com/electrum">electrum</a></td><td>238d 11h</td></tr>
-<tr><td>aircompressor</td><td><a href="https://github.com/airlift/aircompressor/issues/432">#432</a></td><td>zstd decoder: Huffman table is not reset between frames</td><td><a href="https://github.com/whilo">whilo</a></td><td>18d 3h</td></tr>
-<tr><td>aircompressor</td><td><a href="https://github.com/airlift/aircompressor/issues/433">#433</a></td><td>zstd decoders throw raw ArithmeticException / IllegalStateException / ArrayIn...</td><td><a href="https://github.com/whilo">whilo</a></td><td>18d 3h</td></tr>
-<tr><td>aircompressor</td><td><a href="https://github.com/airlift/aircompressor/issues/434">#434</a></td><td>zstd compressor: latent output-limit and fallback gaps (SequenceEncoder limit...</td><td><a href="https://github.com/whilo">whilo</a></td><td>18d 3h</td></tr>
-<tr><td>aircompressor</td><td><a href="https://github.com/airlift/aircompressor/issues/435">#435</a></td><td>zstd compressor: Huffman sort keeps symbol 0x00 at the front, costing compres...</td><td><a href="https://github.com/whilo">whilo</a></td><td>18d 3h</td></tr>
-<tr><td>airlift</td><td><a href="https://github.com/airlift/airlift/issues/1887">#1887</a></td><td>Inconsistent http-client documentation</td><td><a href="https://github.com/shivamvishal">shivamvishal</a></td><td>255d 19h</td></tr>
-<tr><td>airlift</td><td><a href="https://github.com/airlift/airlift/issues/2021">#2021</a></td><td>[MCP] 2026 protocol</td><td><a href="https://github.com/Randgalt">Randgalt</a></td><td>175d 23h</td></tr>
-<tr><td>airlift</td><td><a href="https://github.com/airlift/airlift/issues/2273">#2273</a></td><td>Reset pooled HTTP connections after transport failures</td><td><a href="https://github.com/giggsoff">giggsoff</a></td><td>18d 15h</td></tr>
-<tr><td>airlift</td><td><a href="https://github.com/airlift/airlift/issues/2298">#2298</a></td><td>ApiPatch validation strictness and hardcoded OpenAPI description</td><td><a href="https://github.com/11xor6">11xor6</a></td><td>8d 12h</td></tr>
-<tr><td>airlift</td><td><a href="https://github.com/airlift/airlift/issues/2299">#2299</a></td><td>ApiPatch validation strictness and hardcoded OpenAPI description</td><td><a href="https://github.com/11xor6">11xor6</a></td><td>8d 12h</td></tr>
-<tr><td>airstyle</td><td><a href="https://github.com/airlift/airstyle/issues/28">#28</a></td><td>Unused import is kept when its name appears elsewhere in the file</td><td><a href="https://github.com/findepi">findepi</a></td><td>59d 20h</td></tr>
-<tr><td>classfile</td><td><a href="https://github.com/airlift/classfile/issues/47">#47</a></td><td>Large if trees from searched CASE expressions fail to split and hit raw class...</td><td><a href="https://github.com/raunaqmorarka">raunaqmorarka</a></td><td>23h 09m</td></tr>
-<tr><td>classfile</td><td><a href="https://github.com/airlift/classfile/issues/48">#48</a></td><td>Add a dedicated CompilationException subclass for classfile/method size limits</td><td><a href="https://github.com/wendigo">wendigo</a></td><td>10h 10m</td></tr>
+<tr><td>airbase</td><td><a href="https://github.com/airlift/airbase/issues/1120">#1120</a></td><td>Add checkstyle rule CommentsIndentation</td><td><a href="https://github.com/electrum">electrum</a></td><td>291d 22h</td></tr>
+<tr><td>airbase</td><td><a href="https://github.com/airlift/airbase/issues/1177">#1177</a></td><td>Add additional check style rules</td><td><a href="https://github.com/electrum">electrum</a></td><td>239d 11h</td></tr>
+<tr><td>aircompressor</td><td><a href="https://github.com/airlift/aircompressor/issues/432">#432</a></td><td>zstd decoder: Huffman table is not reset between frames</td><td><a href="https://github.com/whilo">whilo</a></td><td>19d 3h</td></tr>
+<tr><td>aircompressor</td><td><a href="https://github.com/airlift/aircompressor/issues/433">#433</a></td><td>zstd decoders throw raw ArithmeticException / IllegalStateException / ArrayIn...</td><td><a href="https://github.com/whilo">whilo</a></td><td>19d 3h</td></tr>
+<tr><td>aircompressor</td><td><a href="https://github.com/airlift/aircompressor/issues/434">#434</a></td><td>zstd compressor: latent output-limit and fallback gaps (SequenceEncoder limit...</td><td><a href="https://github.com/whilo">whilo</a></td><td>19d 3h</td></tr>
+<tr><td>aircompressor</td><td><a href="https://github.com/airlift/aircompressor/issues/435">#435</a></td><td>zstd compressor: Huffman sort keeps symbol 0x00 at the front, costing compres...</td><td><a href="https://github.com/whilo">whilo</a></td><td>19d 3h</td></tr>
+<tr><td>airlift</td><td><a href="https://github.com/airlift/airlift/issues/1887">#1887</a></td><td>Inconsistent http-client documentation</td><td><a href="https://github.com/shivamvishal">shivamvishal</a></td><td>256d 19h</td></tr>
+<tr><td>airlift</td><td><a href="https://github.com/airlift/airlift/issues/2021">#2021</a></td><td>[MCP] 2026 protocol</td><td><a href="https://github.com/Randgalt">Randgalt</a></td><td>176d 23h</td></tr>
+<tr><td>airlift</td><td><a href="https://github.com/airlift/airlift/issues/2273">#2273</a></td><td>Reset pooled HTTP connections after transport failures</td><td><a href="https://github.com/giggsoff">giggsoff</a></td><td>19d 15h</td></tr>
+<tr><td>airlift</td><td><a href="https://github.com/airlift/airlift/issues/2298">#2298</a></td><td>ApiPatch validation strictness and hardcoded OpenAPI description</td><td><a href="https://github.com/11xor6">11xor6</a></td><td>9d 12h</td></tr>
+<tr><td>airlift</td><td><a href="https://github.com/airlift/airlift/issues/2299">#2299</a></td><td>ApiPatch validation strictness and hardcoded OpenAPI description</td><td><a href="https://github.com/11xor6">11xor6</a></td><td>9d 12h</td></tr>
+<tr><td>airstyle</td><td><a href="https://github.com/airlift/airstyle/issues/28">#28</a></td><td>Unused import is kept when its name appears elsewhere in the file</td><td><a href="https://github.com/findepi">findepi</a></td><td>60d 20h</td></tr>
+<tr><td>classfile</td><td><a href="https://github.com/airlift/classfile/issues/47">#47</a></td><td>Large if trees from searched CASE expressions fail to split and hit raw class...</td><td><a href="https://github.com/raunaqmorarka">raunaqmorarka</a></td><td>1d 23h</td></tr>
 </tbody>
 </table>
 
-[query](https://github.com/trinodb/reports/blob/8574294a00b5b5b09293ab434de98cad8a39487d/sql/airlift/03-unanswered-issues.sql)
+[query](https://github.com/trinodb/reports/blob/0415c30b4ee91975609c9ec913d121db70975026/sql/airlift/03-unanswered-issues.sql)
 
 ## First-time contributors
 
@@ -141,7 +140,7 @@ A quick first response keeps new people coming back. Thank them, and point them 
 </tbody>
 </table>
 
-[query](https://github.com/trinodb/reports/blob/8574294a00b5b5b09293ab434de98cad8a39487d/sql/airlift/04-first-time-contributors.sql)
+[query](https://github.com/trinodb/reports/blob/0415c30b4ee91975609c9ec913d121db70975026/sql/airlift/04-first-time-contributors.sql)
 
 ## Who reviews
 
@@ -167,6 +166,6 @@ When one person reviews almost everything, the repository stops when they're awa
 </tbody>
 </table>
 
-[query](https://github.com/trinodb/reports/blob/8574294a00b5b5b09293ab434de98cad8a39487d/sql/airlift/05-reviewers.sql)
+[query](https://github.com/trinodb/reports/blob/0415c30b4ee91975609c9ec913d121db70975026/sql/airlift/05-reviewers.sql)
 
-Generated on Sun Dec 20 06:14:50 UTC 2026
+Generated on Mon Dec 21 06:19:24 UTC 2026
