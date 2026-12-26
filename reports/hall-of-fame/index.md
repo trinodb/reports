@@ -24,12 +24,10 @@ People whose first pull request was merged in the last 30 days, newest first. If
 <tr><td>2026-12-07</td><td><a href="https://github.com/Akanksha-kedia">Akanksha-kedia</a></td><td><a href="https://github.com/trinodb/trino/pull/32551">#32551</a></td><td>Add Polaris section to Iceberg REST catalog docs</td><td>3d 13h</td><td><a href="https://github.com/ebyhr">ebyhr</a></td></tr>
 <tr><td>2026-12-02</td><td><a href="https://github.com/lavkushry">lavkushry</a></td><td><a href="https://github.com/trinodb/trino/pull/32057">#32057</a></td><td>Document Airlift codestyle for contributors</td><td>21d 17h</td><td><a href="https://github.com/ebyhr">ebyhr</a></td></tr>
 <tr><td>2026-11-30</td><td><a href="https://github.com/Ebel-24">Ebel-24</a></td><td><a href="https://github.com/trinodb/trino/pull/31858">#31858</a></td><td>Report unnamed row fields as NOT_SUPPORTED in Delta ADD COLUMN</td><td>32d 20h</td><td><a href="https://github.com/ebyhr">ebyhr</a></td></tr>
-<tr><td>2026-11-26</td><td><a href="https://github.com/leekyungryul">leekyungryul</a></td><td><a href="https://github.com/trinodb/trino/pull/31843">#31843</a></td><td>Reconfigure groups on soft memory limit fraction change</td><td>29d 1h</td><td><a href="https://github.com/electrum">electrum</a></td></tr>
-<tr><td>2026-11-25</td><td><a href="https://github.com/akmhmgc">akmhmgc</a></td><td><a href="https://github.com/trinodb/trino/pull/31945">#31945</a></td><td>Cancel unfinished BigQuery read streams on close</td><td>24d 17h</td><td><a href="https://github.com/ebyhr">ebyhr</a></td></tr>
 </tbody>
 </table>
 
-[query](https://github.com/trinodb/reports/blob/ff75c9f4b19928acc7fcecfbc20b6c02af533506/sql/hall-of-fame/01-welcome.sql)
+[query](https://github.com/trinodb/reports/blob/7db8302daa05580398529cafbc03408263536cb5/sql/hall-of-fame/01-welcome.sql)
 
 ## Milestones
 
@@ -53,7 +51,7 @@ People whose 10th, 25th, 50th, 100th, 250th, 500th, or 1000th pull request was m
 </tbody>
 </table>
 
-[query](https://github.com/trinodb/reports/blob/ff75c9f4b19928acc7fcecfbc20b6c02af533506/sql/hall-of-fame/02-milestones.sql)
+[query](https://github.com/trinodb/reports/blob/7db8302daa05580398529cafbc03408263536cb5/sql/hall-of-fame/02-milestones.sql)
 
 ## Top authors of the last 12 months
 
@@ -62,21 +60,21 @@ People with the most merged pull requests in the last 12 months. The change is t
 <pre><code>
  Rank | Change | Merged pull requests |                                |      Person       
 ------+--------+----------------------+--------------------------------+-------------------
-    1 | =      |                  338 | ██████████████████████████████ | <a href="https://github.com/wendigo">wendigo</a>           
+    1 | =      |                  340 | ██████████████████████████████ | <a href="https://github.com/wendigo">wendigo</a>           
     2 | ▲ 5    |                  308 | ███████████████████████████    | <a href="https://github.com/findepi">findepi</a>           
     3 | ▼ 1    |                  230 | ████████████████████           | <a href="https://github.com/ebyhr">ebyhr</a>             
     4 | =      |                  144 | █████████████                  | <a href="https://github.com/raunaqmorarka">raunaqmorarka</a>     
-    5 | ▲ 8    |                  128 | ███████████                    | <a href="https://github.com/dain">dain</a>              
+    5 | ▲ 8    |                  132 | ████████████                   | <a href="https://github.com/dain">dain</a>              
     6 | ▲ 2    |                  100 | █████████                      | <a href="https://github.com/electrum">electrum</a>          
     7 | ▼ 4    |                   95 | ████████                       | <a href="https://github.com/chenjian2664">chenjian2664</a>      
-    8 | ▲ 3    |                   77 | ███████                        | <a href="https://github.com/findinpath">findinpath</a>        
-    9 | ▲ 10   |                   66 | ██████                         | <a href="https://github.com/martint">martint</a>           
-   10 | ▲ 5    |                   35 | ███                            | <a href="https://github.com/gertjanal">gertjanal</a>         
+    8 | ▲ 3    |                   76 | ███████                        | <a href="https://github.com/findinpath">findinpath</a>        
+    9 | ▲ 9    |                   66 | ██████                         | <a href="https://github.com/martint">martint</a>           
+   10 | ▲ 4    |                   34 | ███                            | <a href="https://github.com/gertjanal">gertjanal</a>         
    11 | ▼ 5    |                   32 | ███                            | <a href="https://github.com/losipiuk">losipiuk</a>          
-   12 | ▲ 29   |                   31 | ███                            | <a href="https://github.com/JohnFitzpatrick44">JohnFitzpatrick44</a> 
-   12 | new    |                   31 | ███                            | <a href="https://github.com/p3tr0sz">p3tr0sz</a>           
+   11 | new    |                   32 | ███                            | <a href="https://github.com/p3tr0sz">p3tr0sz</a>           
+   13 | ▲ 28   |                   31 | ███                            | <a href="https://github.com/JohnFitzpatrick44">JohnFitzpatrick44</a> 
    14 | new    |                   30 | ███                            | <a href="https://github.com/jiwen624">jiwen624</a>          
-   15 | ▲ 26   |                   24 | ██                             | <a href="https://github.com/tbaeg">tbaeg</a>             
+   15 | ▲ 26   |                   25 | ██                             | <a href="https://github.com/tbaeg">tbaeg</a>             
    16 | =      |                   21 | ██                             | <a href="https://github.com/piotrrzysko">piotrrzysko</a>       
    17 | ▲ 5    |                   19 | ██                             | <a href="https://github.com/Praveen2112">Praveen2112</a>       
    17 | ▲ 11   |                   19 | ██                             | <a href="https://github.com/krvikash">krvikash</a>          
@@ -84,7 +82,7 @@ People with the most merged pull requests in the last 12 months. The change is t
    20 | ▲ 2    |                   16 | █                              | <a href="https://github.com/takezoe">takezoe</a>           
 (20 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/ff75c9f4b19928acc7fcecfbc20b6c02af533506/sql/hall-of-fame/03-top-authors.sql)
+[query](https://github.com/trinodb/reports/blob/7db8302daa05580398529cafbc03408263536cb5/sql/hall-of-fame/03-top-authors.sql)
 
 ## Top reviewers of the last 12 months
 
@@ -94,20 +92,20 @@ People who reviewed the most pull requests of other people in the last 12 months
  Rank | Change | Reviewed pull requests |                                |     Person      
 ------+--------+------------------------+--------------------------------+-----------------
     1 | =      |                    740 | ██████████████████████████████ | <a href="https://github.com/wendigo">wendigo</a>         
-    2 | ▲ 1    |                    587 | ████████████████████████       | <a href="https://github.com/raunaqmorarka">raunaqmorarka</a>   
-    3 | ▼ 1    |                    567 | ███████████████████████        | <a href="https://github.com/ebyhr">ebyhr</a>           
+    2 | ▲ 1    |                    592 | ████████████████████████       | <a href="https://github.com/raunaqmorarka">raunaqmorarka</a>   
+    3 | ▼ 1    |                    566 | ███████████████████████        | <a href="https://github.com/ebyhr">ebyhr</a>           
     4 | ▲ 2    |                    538 | ██████████████████████         | <a href="https://github.com/findepi">findepi</a>         
     5 | =      |                    304 | ████████████                   | <a href="https://github.com/chenjian2664">chenjian2664</a>    
     6 | ▼ 2    |                    185 | ████████                       | <a href="https://github.com/losipiuk">losipiuk</a>        
     7 | ▲ 6    |                    176 | ███████                        | <a href="https://github.com/findinpath">findinpath</a>      
-    8 | ▲ 4    |                    173 | ███████                        | <a href="https://github.com/dain">dain</a>            
+    8 | ▲ 4    |                    175 | ███████                        | <a href="https://github.com/dain">dain</a>            
     9 | ▼ 1    |                    155 | ██████                         | <a href="https://github.com/martint">martint</a>         
-   10 | =      |                    129 | █████                          | <a href="https://github.com/electrum">electrum</a>        
+   10 | =      |                    134 | █████                          | <a href="https://github.com/electrum">electrum</a>        
    11 | ▼ 4    |                    104 | ████                           | <a href="https://github.com/Praveen2112">Praveen2112</a>     
    12 | ▲ 2    |                     50 | ██                             | <a href="https://github.com/kokosing">kokosing</a>        
    13 | new    |                     35 | █                              | <a href="https://github.com/raphaelsolarski">raphaelsolarski</a> 
    14 | ▼ 5    |                     33 | █                              | <a href="https://github.com/mosabua">mosabua</a>         
-   15 | new    |                     32 | █                              | <a href="https://github.com/p3tr0sz">p3tr0sz</a>         
+   14 | new    |                     33 | █                              | <a href="https://github.com/p3tr0sz">p3tr0sz</a>         
    16 | ▲ 5    |                     28 | █                              | <a href="https://github.com/krvikash">krvikash</a>        
    17 | ▼ 2    |                     27 | █                              | <a href="https://github.com/kasiafi">kasiafi</a>         
    18 | ▲ 4    |                     26 | █                              | <a href="https://github.com/marcinsbd">marcinsbd</a>       
@@ -115,7 +113,7 @@ People who reviewed the most pull requests of other people in the last 12 months
    20 | ▼ 2    |                     22 | █                              | <a href="https://github.com/hashhar">hashhar</a>         
 (20 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/ff75c9f4b19928acc7fcecfbc20b6c02af533506/sql/hall-of-fame/04-top-reviewers.sql)
+[query](https://github.com/trinodb/reports/blob/7db8302daa05580398529cafbc03408263536cb5/sql/hall-of-fame/04-top-reviewers.sql)
 
 ## Top mergers of the last 12 months
 
@@ -124,9 +122,9 @@ Maintainers who merged the most pull requests of other people in the last 12 mon
 <pre><code>
  Rank | Change | Merged pull requests |                                |    Person     
 ------+--------+----------------------+--------------------------------+---------------
-    1 | =      |                  278 | ██████████████████████████████ | <a href="https://github.com/ebyhr">ebyhr</a>         
-    2 | =      |                  176 | ███████████████████            | <a href="https://github.com/wendigo">wendigo</a>       
-    3 | =      |                  127 | ██████████████                 | <a href="https://github.com/raunaqmorarka">raunaqmorarka</a> 
+    1 | =      |                  280 | ██████████████████████████████ | <a href="https://github.com/ebyhr">ebyhr</a>         
+    2 | =      |                  175 | ███████████████████            | <a href="https://github.com/wendigo">wendigo</a>       
+    3 | =      |                  129 | ██████████████                 | <a href="https://github.com/raunaqmorarka">raunaqmorarka</a> 
     4 | ▲ 3    |                  126 | ██████████████                 | <a href="https://github.com/findepi">findepi</a>       
     5 | new    |                   47 | █████                          | <a href="https://github.com/chenjian2664">chenjian2664</a>  
     6 | ▲ 1    |                   27 | ███                            | <a href="https://github.com/losipiuk">losipiuk</a>      
@@ -141,7 +139,7 @@ Maintainers who merged the most pull requests of other people in the last 12 mon
    14 | ▼ 2    |                    1 | ▏                              | <a href="https://github.com/kasiafi">kasiafi</a>       
 (15 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/ff75c9f4b19928acc7fcecfbc20b6c02af533506/sql/hall-of-fame/05-top-mergers.sql)
+[query](https://github.com/trinodb/reports/blob/7db8302daa05580398529cafbc03408263536cb5/sql/hall-of-fame/05-top-mergers.sql)
 
 ## Who reviews whom
 
@@ -154,13 +152,13 @@ Use it to find who reviews the work in an author's area, so who to ask for a rev
  wendigo           |               416 |   ▒ ░ ▒ ░ ░ ░ ░ ░ ░ ░ ░ | A <a href="https://github.com/wendigo">wendigo</a>       
  findepi           |               325 | ▒ ░ ░   ░ ▒ ░ ░ ░ ░ ░ ░ | B <a href="https://github.com/raunaqmorarka">raunaqmorarka</a> 
  ebyhr             |               247 | ▒ ░   ░ ▒ ░ ░ ░ ░ ░ ░   | C <a href="https://github.com/ebyhr">ebyhr</a>         
- raunaqmorarka     |               149 | ▓   ░ ░ ░ ░ ░ ░ ░   ░   | D <a href="https://github.com/findepi">findepi</a>       
- dain              |               142 | ▒ ▒ ░ ░ ░ ░ ░   ░ ▒     | E <a href="https://github.com/chenjian2664">chenjian2664</a>  
- chenjian2664      |               111 | ▒ ░ ▒ ░     ░ ░ ░ ░ ░   | F <a href="https://github.com/losipiuk">losipiuk</a>      
+ dain              |               151 | ▒ ▒ ░ ░ ░ ░ ░   ░ ▒     | D <a href="https://github.com/findepi">findepi</a>       
+ raunaqmorarka     |               151 | ▓   ░ ░ ░ ░ ░ ░ ░   ░   | E <a href="https://github.com/chenjian2664">chenjian2664</a>  
+ chenjian2664      |               113 | ▒ ░ ▒ ░     ░ ░ ░ ░ ░   | F <a href="https://github.com/losipiuk">losipiuk</a>      
  electrum          |               108 | ▒ ░ ░ ▒ ░ ░ ░ ▒ ░   ░   | G <a href="https://github.com/findinpath">findinpath</a>    
- findinpath        |                89 | ░ ░ ▓ ░ ░ ░   ░ ░ ░ ░   | H <a href="https://github.com/dain">dain</a>          
+ findinpath        |                88 | ░ ░ ▓ ░ ░ ░   ░ ░ ░ ░   | H <a href="https://github.com/dain">dain</a>          
  martint           |                75 | ▓ ░ ░ ░ ░   ░ ░   ░ ░   | I <a href="https://github.com/martint">martint</a>       
- gertjanal         |                45 | ▒ ░ ░ ░ ░ ░   ░ ░ ░   ░ | J <a href="https://github.com/electrum">electrum</a>      
+ gertjanal         |                44 | ▒ ░ ░ ░ ░ ░   ░ ░ ░   ░ | J <a href="https://github.com/electrum">electrum</a>      
  p3tr0sz           |                37 | ░ ░ ░ ▒   ▒ ░   ░   ░   | K <a href="https://github.com/Praveen2112">Praveen2112</a>   
  jiwen624          |                35 | ░ ▒ ░ ▓ ░   ░ ░ ░       | L <a href="https://github.com/kokosing">kokosing</a>      
  JohnFitzpatrick44 |                34 | ░ ░ ▓ ░ ░ ░ ░ ░         |                 
@@ -168,7 +166,7 @@ Use it to find who reviews the work in an author's area, so who to ask for a rev
  tbaeg             |                30 | ░ ▓ ▒ ░ ░   ░         ░ |                 
 (15 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/ff75c9f4b19928acc7fcecfbc20b6c02af533506/sql/hall-of-fame/06-who-reviews-whom.sql)
+[query](https://github.com/trinodb/reports/blob/7db8302daa05580398529cafbc03408263536cb5/sql/hall-of-fame/06-who-reviews-whom.sql)
 
 ## Who merges whose work
 
@@ -180,30 +178,30 @@ A long-standing pair often means a mentor, or the go-to maintainer for an area. 
 <tr><th>Author</th><th>Merged by</th><th style="text-align: right">Merged in the last 12 months</th><th>Share of the author's merges</th><th style="text-align: right">All time</th><th>Pair since</th></tr>
 </thead>
 <tbody>
-<tr><td><a href="https://github.com/findinpath">findinpath</a></td><td><a href="https://github.com/ebyhr">ebyhr</a></td><td style="text-align: right">50</td><td>65%</td><td style="text-align: right">179</td><td>2021</td></tr>
+<tr><td><a href="https://github.com/findinpath">findinpath</a></td><td><a href="https://github.com/ebyhr">ebyhr</a></td><td style="text-align: right">49</td><td>64%</td><td style="text-align: right">179</td><td>2021</td></tr>
 <tr><td><a href="https://github.com/JohnFitzpatrick44">JohnFitzpatrick44</a></td><td><a href="https://github.com/ebyhr">ebyhr</a></td><td style="text-align: right">21</td><td>72%</td><td style="text-align: right">25</td><td>2025</td></tr>
 <tr><td><a href="https://github.com/ebyhr">ebyhr</a></td><td><a href="https://github.com/wendigo">wendigo</a></td><td style="text-align: right">19</td><td>51%</td><td style="text-align: right">163</td><td>2023</td></tr>
-<tr><td><a href="https://github.com/p3tr0sz">p3tr0sz</a></td><td><a href="https://github.com/losipiuk">losipiuk</a></td><td style="text-align: right">17</td><td>55%</td><td style="text-align: right">17</td><td>2026</td></tr>
+<tr><td><a href="https://github.com/p3tr0sz">p3tr0sz</a></td><td><a href="https://github.com/losipiuk">losipiuk</a></td><td style="text-align: right">17</td><td>53%</td><td style="text-align: right">17</td><td>2026</td></tr>
 <tr><td><a href="https://github.com/jiwen624">jiwen624</a></td><td><a href="https://github.com/findepi">findepi</a></td><td style="text-align: right">16</td><td>52%</td><td style="text-align: right">16</td><td>2026</td></tr>
 <tr><td><a href="https://github.com/chenjian2664">chenjian2664</a></td><td><a href="https://github.com/ebyhr">ebyhr</a></td><td style="text-align: right">13</td><td>37%</td><td style="text-align: right">145</td><td>2022</td></tr>
 <tr><td><a href="https://github.com/findepi">findepi</a></td><td><a href="https://github.com/wendigo">wendigo</a></td><td style="text-align: right">13</td><td>59%</td><td style="text-align: right">64</td><td>2023</td></tr>
-<tr><td><a href="https://github.com/gertjanal">gertjanal</a></td><td><a href="https://github.com/wendigo">wendigo</a></td><td style="text-align: right">13</td><td>38%</td><td style="text-align: right">20</td><td>2025</td></tr>
+<tr><td><a href="https://github.com/gertjanal">gertjanal</a></td><td><a href="https://github.com/wendigo">wendigo</a></td><td style="text-align: right">12</td><td>36%</td><td style="text-align: right">20</td><td>2025</td></tr>
 <tr><td><a href="https://github.com/krvikash">krvikash</a></td><td><a href="https://github.com/ebyhr">ebyhr</a></td><td style="text-align: right">12</td><td>63%</td><td style="text-align: right">82</td><td>2022</td></tr>
 <tr><td><a href="https://github.com/ebyhr">ebyhr</a></td><td><a href="https://github.com/chenjian2664">chenjian2664</a></td><td style="text-align: right">11</td><td>30%</td><td style="text-align: right">11</td><td>2026</td></tr>
 <tr><td><a href="https://github.com/martint">martint</a></td><td><a href="https://github.com/wendigo">wendigo</a></td><td style="text-align: right">11</td><td>85%</td><td style="text-align: right">20</td><td>2023</td></tr>
 <tr><td><a href="https://github.com/piotrrzysko">piotrrzysko</a></td><td><a href="https://github.com/findepi">findepi</a></td><td style="text-align: right">10</td><td>48%</td><td style="text-align: right">17</td><td>2025</td></tr>
 <tr><td><a href="https://github.com/bvolpato">bvolpato</a></td><td><a href="https://github.com/raunaqmorarka">raunaqmorarka</a></td><td style="text-align: right">9</td><td>50%</td><td style="text-align: right">9</td><td>2026</td></tr>
 <tr><td><a href="https://github.com/chenjian2664">chenjian2664</a></td><td><a href="https://github.com/wendigo">wendigo</a></td><td style="text-align: right">9</td><td>26%</td><td style="text-align: right">38</td><td>2023</td></tr>
-<tr><td><a href="https://github.com/tbaeg">tbaeg</a></td><td><a href="https://github.com/raunaqmorarka">raunaqmorarka</a></td><td style="text-align: right">9</td><td>39%</td><td style="text-align: right">15</td><td>2024</td></tr>
+<tr><td><a href="https://github.com/tbaeg">tbaeg</a></td><td><a href="https://github.com/ebyhr">ebyhr</a></td><td style="text-align: right">9</td><td>38%</td><td style="text-align: right">10</td><td>2024</td></tr>
+<tr><td><a href="https://github.com/tbaeg">tbaeg</a></td><td><a href="https://github.com/raunaqmorarka">raunaqmorarka</a></td><td style="text-align: right">9</td><td>38%</td><td style="text-align: right">15</td><td>2024</td></tr>
 <tr><td><a href="https://github.com/chenjian2664">chenjian2664</a></td><td><a href="https://github.com/findepi">findepi</a></td><td style="text-align: right">8</td><td>23%</td><td style="text-align: right">9</td><td>2024</td></tr>
 <tr><td><a href="https://github.com/dain">dain</a></td><td><a href="https://github.com/wendigo">wendigo</a></td><td style="text-align: right">8</td><td>57%</td><td style="text-align: right">9</td><td>2024</td></tr>
 <tr><td><a href="https://github.com/takezoe">takezoe</a></td><td><a href="https://github.com/ebyhr">ebyhr</a></td><td style="text-align: right">8</td><td>50%</td><td style="text-align: right">26</td><td>2023</td></tr>
-<tr><td><a href="https://github.com/tbaeg">tbaeg</a></td><td><a href="https://github.com/ebyhr">ebyhr</a></td><td style="text-align: right">8</td><td>35%</td><td style="text-align: right">9</td><td>2024</td></tr>
 <tr><td><a href="https://github.com/electrum">electrum</a></td><td><a href="https://github.com/wendigo">wendigo</a></td><td style="text-align: right">7</td><td>54%</td><td style="text-align: right">24</td><td>2023</td></tr>
 </tbody>
 </table>
 
-[query](https://github.com/trinodb/reports/blob/ff75c9f4b19928acc7fcecfbc20b6c02af533506/sql/hall-of-fame/07-author-merger-pairs.sql)
+[query](https://github.com/trinodb/reports/blob/7db8302daa05580398529cafbc03408263536cb5/sql/hall-of-fame/07-author-merger-pairs.sql)
 
 ## Steady contributors
 
@@ -213,14 +211,14 @@ Steady, long-term work keeps the project going, even when it never tops a rankin
 <pre><code>
  Months active | Merged or reviewed |      Last 24 months      |    Person     
 ---------------+--------------------+--------------------------+---------------
-            24 |               2370 | ▄▆▄▃▂▃▃▃▄█▅▃▃█▆▄▂▇▇▃▃▄▆▇ | <a href="https://github.com/wendigo">wendigo</a>       
-            24 |               2323 | ▄▄▄▄▃▃▄▃▄▅▅▆▅▇█▇█▇▅█▇█▅▄ | <a href="https://github.com/ebyhr">ebyhr</a>         
-            24 |               1225 | ▂▂▁▃▃▃▂▃▄▃▃▂▂▂▂▂▂▂▄▃▆▆▇█ | <a href="https://github.com/raunaqmorarka">raunaqmorarka</a> 
+            24 |               2373 | ▄▆▄▃▂▃▃▃▄█▅▃▃█▆▄▂▇▇▃▃▄▆▇ | <a href="https://github.com/wendigo">wendigo</a>       
+            24 |               2324 | ▄▄▄▄▃▃▄▃▄▅▅▆▅▇█▇█▇▅█▇█▅▄ | <a href="https://github.com/ebyhr">ebyhr</a>         
+            24 |               1230 | ▂▂▁▃▃▃▂▃▄▃▃▂▂▂▂▂▂▂▄▃▆▆▇█ | <a href="https://github.com/raunaqmorarka">raunaqmorarka</a> 
             24 |                831 | ▂▂▂▂▃▄▅▆▅▆▆▇▇▄▇▅▃▂▂▃▅▆█▅ | <a href="https://github.com/chenjian2664">chenjian2664</a>  
             24 |                522 | ▇█▄▅▂▆▄▁▄▅▃▂▂▅▅▂▃▃▃▁▃▅▄▄ | <a href="https://github.com/losipiuk">losipiuk</a>      
-            24 |                381 | ▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▃▁▁▂▁▁▁█ | <a href="https://github.com/dain">dain</a>          
+            24 |                387 | ▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▃▁▁▂▁▁▁█ | <a href="https://github.com/dain">dain</a>          
             24 |                361 | ▃▄▃▁▁▂▁▂▂▅▃▄▁▆▄▂▆██▁▃▄▂▄ | <a href="https://github.com/martint">martint</a>       
-            24 |                355 | ▂▃▅▁▁▂▂▂▁▃▁▁▁▂▂▂█▃▄▄▃▃▅▃ | <a href="https://github.com/electrum">electrum</a>      
+            24 |                360 | ▂▃▅▁▁▂▂▂▁▃▁▁▁▂▂▂█▃▄▄▃▃▅▃ | <a href="https://github.com/electrum">electrum</a>      
             24 |                261 | ▅▅▃▂▆▂▃▄▆▅▅▃▅▄▃▂▃▅█▃▅▆▄▅ | <a href="https://github.com/Praveen2112">Praveen2112</a>   
             23 |                363 | ▂▃▃▂▁▁▁▁.▁▃▄▅▄▇▆▅█▅▄▇▆▄▂ | <a href="https://github.com/findinpath">findinpath</a>    
             23 |                146 | ▃▄▆▆▇▄▅▃▄▆█▄▂▁▂▁▁▃▃.▃▁▁▁ | <a href="https://github.com/pettyjamesm">pettyjamesm</a>   
@@ -235,7 +233,7 @@ Steady, long-term work keeps the project going, even when it never tops a rankin
             18 |                 61 | ▇█▇▂▄▃.▃.▁▁▁...▂▁.▂▂▂▄▄▇ | <a href="https://github.com/nineinchnick">nineinchnick</a>  
 (20 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/ff75c9f4b19928acc7fcecfbc20b6c02af533506/sql/hall-of-fame/08-steady-contributors.sql)
+[query](https://github.com/trinodb/reports/blob/7db8302daa05580398529cafbc03408263536cb5/sql/hall-of-fame/08-steady-contributors.sql)
 
 ## All-time top 10
 
@@ -246,19 +244,19 @@ The people who authored, reviewed, and merged the most pull requests since the p
 <tr><th style="text-align: right">Rank</th><th>Author</th><th style="text-align: right">Merged pull requests</th><th>Reviewer</th><th style="text-align: right">Reviewed pull requests</th><th>Merger</th><th style="text-align: right">Merged for others</th></tr>
 </thead>
 <tbody>
-<tr><td style="text-align: right">1</td><td><a href="https://github.com/findepi">findepi</a></td><td style="text-align: right">2436</td><td><a href="https://github.com/findepi">findepi</a></td><td style="text-align: right">4435</td><td><a href="https://github.com/ebyhr">ebyhr</a></td><td style="text-align: right">1363</td></tr>
+<tr><td style="text-align: right">1</td><td><a href="https://github.com/findepi">findepi</a></td><td style="text-align: right">2436</td><td><a href="https://github.com/findepi">findepi</a></td><td style="text-align: right">4435</td><td><a href="https://github.com/ebyhr">ebyhr</a></td><td style="text-align: right">1366</td></tr>
 <tr><td style="text-align: right">2</td><td><a href="https://github.com/ebyhr">ebyhr</a></td><td style="text-align: right">1695</td><td><a href="https://github.com/ebyhr">ebyhr</a></td><td style="text-align: right">3213</td><td><a href="https://github.com/findepi">findepi</a></td><td style="text-align: right">1216</td></tr>
-<tr><td style="text-align: right">3</td><td><a href="https://github.com/wendigo">wendigo</a></td><td style="text-align: right">1536</td><td><a href="https://github.com/wendigo">wendigo</a></td><td style="text-align: right">2728</td><td><a href="https://github.com/wendigo">wendigo</a></td><td style="text-align: right">737</td></tr>
+<tr><td style="text-align: right">3</td><td><a href="https://github.com/wendigo">wendigo</a></td><td style="text-align: right">1538</td><td><a href="https://github.com/wendigo">wendigo</a></td><td style="text-align: right">2729</td><td><a href="https://github.com/wendigo">wendigo</a></td><td style="text-align: right">737</td></tr>
 <tr><td style="text-align: right">4</td><td><a href="https://github.com/electrum">electrum</a></td><td style="text-align: right">871</td><td><a href="https://github.com/losipiuk">losipiuk</a></td><td style="text-align: right">2275</td><td><a href="https://github.com/martint">martint</a></td><td style="text-align: right">718</td></tr>
-<tr><td style="text-align: right">5</td><td><a href="https://github.com/martint">martint</a></td><td style="text-align: right">676</td><td><a href="https://github.com/electrum">electrum</a></td><td style="text-align: right">2181</td><td><a href="https://github.com/electrum">electrum</a></td><td style="text-align: right">643</td></tr>
+<tr><td style="text-align: right">5</td><td><a href="https://github.com/martint">martint</a></td><td style="text-align: right">676</td><td><a href="https://github.com/electrum">electrum</a></td><td style="text-align: right">2186</td><td><a href="https://github.com/electrum">electrum</a></td><td style="text-align: right">643</td></tr>
 <tr><td style="text-align: right">6</td><td><a href="https://github.com/sopel39">sopel39</a></td><td style="text-align: right">643</td><td><a href="https://github.com/martint">martint</a></td><td style="text-align: right">2037</td><td><a href="https://github.com/sopel39">sopel39</a></td><td style="text-align: right">487</td></tr>
 <tr><td style="text-align: right">7</td><td><a href="https://github.com/raunaqmorarka">raunaqmorarka</a></td><td style="text-align: right">584</td><td><a href="https://github.com/kokosing">kokosing</a></td><td style="text-align: right">1860</td><td><a href="https://github.com/kokosing">kokosing</a></td><td style="text-align: right">456</td></tr>
-<tr><td style="text-align: right">8</td><td><a href="https://github.com/losipiuk">losipiuk</a></td><td style="text-align: right">526</td><td><a href="https://github.com/raunaqmorarka">raunaqmorarka</a></td><td style="text-align: right">1785</td><td><a href="https://github.com/losipiuk">losipiuk</a></td><td style="text-align: right">387</td></tr>
-<tr><td style="text-align: right">9</td><td><a href="https://github.com/dain">dain</a></td><td style="text-align: right">502</td><td><a href="https://github.com/hashhar">hashhar</a></td><td style="text-align: right">1679</td><td><a href="https://github.com/raunaqmorarka">raunaqmorarka</a></td><td style="text-align: right">387</td></tr>
+<tr><td style="text-align: right">8</td><td><a href="https://github.com/losipiuk">losipiuk</a></td><td style="text-align: right">526</td><td><a href="https://github.com/raunaqmorarka">raunaqmorarka</a></td><td style="text-align: right">1790</td><td><a href="https://github.com/raunaqmorarka">raunaqmorarka</a></td><td style="text-align: right">389</td></tr>
+<tr><td style="text-align: right">9</td><td><a href="https://github.com/dain">dain</a></td><td style="text-align: right">506</td><td><a href="https://github.com/hashhar">hashhar</a></td><td style="text-align: right">1679</td><td><a href="https://github.com/losipiuk">losipiuk</a></td><td style="text-align: right">387</td></tr>
 <tr><td style="text-align: right">10</td><td><a href="https://github.com/mosabua">mosabua</a></td><td style="text-align: right">462</td><td><a href="https://github.com/sopel39">sopel39</a></td><td style="text-align: right">1509</td><td><a href="https://github.com/hashhar">hashhar</a></td><td style="text-align: right">379</td></tr>
 </tbody>
 </table>
 
-[query](https://github.com/trinodb/reports/blob/ff75c9f4b19928acc7fcecfbc20b6c02af533506/sql/hall-of-fame/09-all-time.sql)
+[query](https://github.com/trinodb/reports/blob/7db8302daa05580398529cafbc03408263536cb5/sql/hall-of-fame/09-all-time.sql)
 
-Generated on Fri Dec 25 06:16:07 UTC 2026
+Generated on Sat Dec 26 06:14:34 UTC 2026
