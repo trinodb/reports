@@ -10,15 +10,15 @@ When authors grow faster than reviewers, pull requests wait longer, so reviewing
 <pre><code>
               People who               | Per month, 24 months chart | Last 90 days | vs previous 90 | Last 12 months | vs previous 12 
 ---------------------------------------+----------------------------+--------------+----------------+----------------+----------------
- Did any of these                      | ▇████▇▇▆▇▇█▆▆▇▆▇▆▆▇▇▇███   |          386 | ▲ +25%         |            886 | ▼ -5%          
- Opened a pull request                 | ▄▄▅▄▅▄▄▄▅▄▄▅▅▄▅▆▆▆▆▆▇███   |          212 | ▲ +22%         |            444 | ▲ +81%         
- Reviewed a pull request               | ██▇▇▆▇▆▅▆▇██▇█▇▇▆▇▇▇▆▇█▇   |           60 | ▲ +25%         |            107 | ▲ +1%          
- Commented on an issue or pull request | ▇███▇▇▆▆▇▆█▆▆▆▆▇▆▅▆▇▇███   |          279 | ▲ +26%         |            638 | ▼ -8%          
- Opened an issue                       | ▇▇███▆▇▇▇▆▇▄▃▅▆▅▄▅▃▄▆▆▆▅   |          111 | ▲ +8%          |            334 | ▼ -23%         
- Was active for the first time         | ▄▇█▇▇▇▅▆▆▅▇▅▄▅▅▆▆▅▆▅▆▆██   |          206 | ▲ +46%         |            623 | ▲ +1%          
+ Did any of these                      | ▇████▇▇▆▇▇█▆▆▇▆▇▆▆▇▇▇███   |          387 | ▲ +26%         |            890 | ▼ -4%          
+ Opened a pull request                 | ▄▄▅▄▅▄▄▄▅▄▄▅▅▄▅▆▆▆▆▆▇███   |          214 | ▲ +24%         |            448 | ▲ +84%         
+ Reviewed a pull request               | ██▇▇▆▇▆▅▆▇██▇█▇▇▆▇▇▇▆▇█▇   |           59 | ▲ +20%         |            107 | ▲ +1%          
+ Commented on an issue or pull request | ▇███▇▇▆▆▇▆█▆▆▆▆▇▆▅▆▇▇███   |          281 | ▲ +27%         |            640 | ▼ -8%          
+ Opened an issue                       | ▇▇███▆▇▇▇▆▇▄▃▅▆▅▄▅▃▄▆▆▆▅   |          112 | ▲ +9%          |            335 | ▼ -23%         
+ Was active for the first time         | ▄▇█▇▇▇▅▆▆▅▇▅▄▅▅▆▆▅▆▅▆▆██   |          208 | ▲ +49%         |            626 | ▲ +2%          
 (6 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/7db8302daa05580398529cafbc03408263536cb5/sql/community/01-active-people.sql)
+[query](https://github.com/trinodb/reports/blob/8d31932710c5341e84a15f22f4c8250f2e571304/sql/community/01-active-people.sql)
 
 ## Do people come back?
 
@@ -38,7 +38,7 @@ If newcomers rarely come back, review their first pull requests sooner.
  2024-Q4 |     109 | █████████████▒▒▒▒▒▒░░░░░░░░░░░  | 45%       | 17%       | 38% | 27%                     | 41%                     
 (8 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/7db8302daa05580398529cafbc03408263536cb5/sql/community/02-returning-authors.sql)
+[query](https://github.com/trinodb/reports/blob/8d31932710c5341e84a15f22f4c8250f2e571304/sql/community/02-returning-authors.sql)
 
 ## Where do contributors live?
 
@@ -55,10 +55,10 @@ More regions mean that someone is awake to review and answer at any time of the 
  2022        |    192 | 40%      | 32%                         | 6%         | 22%                | ░░░░░░░░░░░░░░░░▒▒▒▒▒▒▒▒▒▒▒▒▒▓▓█████████ 
  2021        |    158 | 46%      | 28%                         | 6%         | 20%                | ░░░░░░░░░░░░░░░░░░▒▒▒▒▒▒▒▒▒▒▒▒▓▓████████ 
  2020        |    157 | 48%      | 21%                         | 11%        | 20%                | ░░░░░░░░░░░░░░░░░░░▒▒▒▒▒▒▒▒▒▓▓▓▓████████ 
- 2019        |    141 | 48%      | 25%                         | 11%        | 16%                | ░░░░░░░░░░░░░░░░░░░▒▒▒▒▒▒▒▒▒▒▓▓▓▓███████ 
+ 2019        |    141 | 49%      | 25%                         | 11%        | 16%                | ░░░░░░░░░░░░░░░░░░░░▒▒▒▒▒▒▒▒▒▒▓▓▓▓██████ 
 (8 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/7db8302daa05580398529cafbc03408263536cb5/sql/community/03-regions.sql)
+[query](https://github.com/trinodb/reports/blob/8d31932710c5341e84a15f22f4c8250f2e571304/sql/community/03-regions.sql)
 
 ## Which companies contribute?
 
@@ -70,8 +70,8 @@ A project where one company writes or reviews most of the changes depends on its
 <tr><th>Company</th><th style="text-align: right">People</th><th style="text-align: right">Merged PRs</th><th>Share of merged PRs</th><th style="text-align: right">Reviews</th><th>Share of reviews</th></tr>
 </thead>
 <tbody>
-<tr><td>Starburst</td><td style="text-align: right">40</td><td style="text-align: right">1088</td><td>49%</td><td style="text-align: right">5719</td><td>62%</td></tr>
-<tr><td>IceGuard</td><td style="text-align: right">4</td><td style="text-align: right">241</td><td>11%</td><td style="text-align: right">429</td><td>5%</td></tr>
+<tr><td>Starburst</td><td style="text-align: right">40</td><td style="text-align: right">1090</td><td>49%</td><td style="text-align: right">5731</td><td>62%</td></tr>
+<tr><td>IceGuard</td><td style="text-align: right">4</td><td style="text-align: right">246</td><td>11%</td><td style="text-align: right">432</td><td>5%</td></tr>
 <tr><td>Amazon</td><td style="text-align: right">5</td><td style="text-align: right">24</td><td>1%</td><td style="text-align: right">54</td><td>1%</td></tr>
 <tr><td>simpligility technologies</td><td style="text-align: right">1</td><td style="text-align: right">10</td><td>0%</td><td style="text-align: right">64</td><td>1%</td></tr>
 <tr><td>insideview</td><td style="text-align: right">1</td><td style="text-align: right">6</td><td>0%</td><td style="text-align: right">16</td><td>0%</td></tr>
@@ -86,11 +86,11 @@ A project where one company writes or reviews most of the changes depends on its
 <tr><td>Gett</td><td style="text-align: right">1</td><td style="text-align: right">5</td><td>0%</td><td style="text-align: right">1</td><td>0%</td></tr>
 <tr><td>LY Corporation</td><td style="text-align: right">2</td><td style="text-align: right">4</td><td>0%</td><td style="text-align: right">2</td><td>0%</td></tr>
 <tr><td>Other 62 companies</td><td style="text-align: right">68</td><td style="text-align: right">94</td><td>4%</td><td style="text-align: right">40</td><td>0%</td></tr>
-<tr><td>No company in the profile, organizations, or commits</td><td style="text-align: right">124</td><td style="text-align: right">692</td><td>31%</td><td style="text-align: right">2851</td><td>31%</td></tr>
+<tr><td>No company in the profile, organizations, or commits</td><td style="text-align: right">124</td><td style="text-align: right">692</td><td>31%</td><td style="text-align: right">2856</td><td>31%</td></tr>
 </tbody>
 </table>
 
-[query](https://github.com/trinodb/reports/blob/7db8302daa05580398529cafbc03408263536cb5/sql/community/04-companies.sql)
+[query](https://github.com/trinodb/reports/blob/8d31932710c5341e84a15f22f4c8250f2e571304/sql/community/04-companies.sql)
 
 ## How often does Trino release?
 
@@ -122,7 +122,7 @@ Long gaps mean that fixes wait longer to reach users.
      465 | 2024-11-21 |   21 | ██████                                |     259 |      38 |          6 | <a href="https://trino.io/docs/current/release/release-465.html">release notes</a> 
 (20 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/7db8302daa05580398529cafbc03408263536cb5/sql/community/05-releases.sql)
+[query](https://github.com/trinodb/reports/blob/8d31932710c5341e84a15f22f4c8250f2e571304/sql/community/05-releases.sql)
 
 ## Are issues handled as fast as they come in?
 
@@ -132,7 +132,7 @@ A backlog that keeps growing needs triage: close what is fixed or can't be repro
 <pre><code>
     Quarter     | Opened | Closed | Backlog change | Open at the end |                    Opened ◀ chart ▶ Closed                    
 ----------------+--------+--------+----------------+-----------------+---------------------------------------------------------------
- 2026-Q4 so far |    270 |    220 | ▲ +50          |            2523 |          █████████████████████│█████████████████              
+ 2026-Q4 so far |    279 |    221 | ▲ +58          |            2531 |          █████████████████████│█████████████████              
  2026-Q3        |    196 |    151 | ▲ +45          |            2473 |                ███████████████│████████████                   
  2026-Q2        |    138 |    116 | ▲ +22          |            2428 |                    ███████████│█████████                      
  2026-Q1        |    211 |    170 | ▲ +41          |            2406 |               ████████████████│█████████████                  
@@ -166,7 +166,7 @@ A backlog that keeps growing needs triage: close what is fixed or can't be repro
  2019-Q1        |    135 |     44 | ▲ +91          |              91 |                     ██████████│███                            
 (32 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/7db8302daa05580398529cafbc03408263536cb5/sql/community/06-issues-flow.sql)
+[query](https://github.com/trinodb/reports/blob/8d31932710c5341e84a15f22f4c8250f2e571304/sql/community/06-issues-flow.sql)
 
 ## How long do users wait for an answer?
 
@@ -176,7 +176,7 @@ Issues closed without a comment were often fixed or closed by their reporter. Th
 <pre><code>
     Quarter     | Issues | Median  | 90% within | 1m             1h          1d     1w    30d     1y | Closed, no comment | Open, no comment 
 ----------------+--------+---------+------------+----------------------------------------------------+--------------------+------------------
- 2026-Q4 so far |    166 | 1d 3h   | 9d 10h     |                 ─────▒▒▒▒▒▒▒█▒▒▒▒▒──               | 22%                | 43%              
+ 2026-Q4 so far |    167 | 1d 3h   | 9d 10h     |                 ─────▒▒▒▒▒▒▒█▒▒▒▒▒──               | 22%                | 44%              
  2026-Q3        |    137 | 7h 54m  | 12d 1h     |          ──────▒▒▒▒▒▒▒▒█▒▒▒▒▒▒▒▒─────              | 31%                | 34%              
  2026-Q2        |    108 | 1d 9h   | 87d 4h     |                  ────▒▒▒▒▒▒▒█▒▒▒▒▒▒──────────      | 24%                | 30%              
  2026-Q1        |    126 | 5h 23m  | 21d 19h    |            ──────▒▒▒▒▒█▒▒▒▒▒▒▒▒▒▒───────           | 25%                | 17%              
@@ -210,7 +210,7 @@ Issues closed without a comment were often fixed or closed by their reporter. Th
  2019-Q1        |     53 | 22h 34m | 1807d 18h  |               ─────▒▒▒▒▒▒▒▒█▒▒▒▒▒▒▒▒▒▒▒▒────────── | 4%                 | 4%               
 (32 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/7db8302daa05580398529cafbc03408263536cb5/sql/community/07-issues-first-response.sql)
+[query](https://github.com/trinodb/reports/blob/8d31932710c5341e84a15f22f4c8250f2e571304/sql/community/07-issues-first-response.sql)
 
 ## Issues waiting for a first answer
 
@@ -222,40 +222,40 @@ If you know the area, ask for details, point to the documentation, or confirm th
 <tr><th>Issue</th><th>Title</th><th>Reporter</th><th>Waiting for</th><th style="text-align: right">Reactions</th></tr>
 </thead>
 <tbody>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32982">#32982</a></td><td>Keep dictionary blocks across the exchange when flattening would exceed a page</td><td><a href="https://github.com/tbaeg">tbaeg</a></td><td>2d 10h</td><td style="text-align: right">0</td></tr>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32981">#32981</a></td><td>Support persistent filesystem caching for elastic Trino clusters</td><td><a href="https://github.com/arturmkr">arturmkr</a></td><td>2d 10h</td><td style="text-align: right">0</td></tr>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32969">#32969</a></td><td>Coordinator scheduler spins when workers are draining</td><td><a href="https://github.com/gjesse">gjesse</a></td><td>2d 13h</td><td style="text-align: right">0</td></tr>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32937">#32937</a></td><td>Avro table with HTTP `avro_schema_url` fails with "Cannot parse &lt;null&gt; schema" when `fs.cache.enabled=true`</td><td><a href="https://github.com/cjunsu">cjunsu</a></td><td>4d 1h</td><td style="text-align: right">0</td></tr>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32931">#32931</a></td><td>Parquet INT96 filters drop matching rows on files from parquet-mr before 1.8.0 (PARQUET-251 statistics)</td><td><a href="https://github.com/KathirK12">KathirK12</a></td><td>4d 4h</td><td style="text-align: right">0</td></tr>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32915">#32915</a></td><td>Iceberg INSERT fails with "Unsupported Hive type: variant" when sorted_by is enabled</td><td><a href="https://github.com/RaulBSC">RaulBSC</a></td><td>4d 19h</td><td style="text-align: right">0</td></tr>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32912">#32912</a></td><td>Support the Druid JDBC driver in Druid connector</td><td><a href="https://github.com/seokyoung-naver">seokyoung-naver</a></td><td>4d 23h</td><td style="text-align: right">0</td></tr>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32905">#32905</a></td><td>Iceberg REST catalog: opt-in conditional table loading (ETag) that works across queries</td><td><a href="https://github.com/vmaksimenko">vmaksimenko</a></td><td>5d 9h</td><td style="text-align: right">0</td></tr>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32873">#32873</a></td><td>ORC writer silently corrupts BIGINT values: PATCHED_BASE base width overflows its header field when |min| ≥ 2^56 (ORC-616 fix missing)</td><td><a href="https://github.com/jakelong95">jakelong95</a></td><td>7d 6h</td><td style="text-align: right">0</td></tr>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32862">#32862</a></td><td>Pinot connector: target-segment-page-size is ignored for gRPC reads, and gRPC streams are not cancelled on close</td><td><a href="https://github.com/wilsontw0423-design">wilsontw0423-design</a></td><td>7d 20h</td><td style="text-align: right">0</td></tr>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32853">#32853</a></td><td>Delta Lake connector does not skip files on nested ROW/STRUCT field predicates even when _delta_log contains nested min/max statistics</td><td><a href="https://github.com/2162174202-sudo">2162174202-sudo</a></td><td>8d 2h</td><td style="text-align: right">0</td></tr>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32835">#32835</a></td><td>Iceberg v3: Reading nested struct fields with `initial-default` silently returns `NULL` instead of the default value, causing wrong query results</td><td><a href="https://github.com/2162174202-sudo">2162174202-sudo</a></td><td>8d 13h</td><td style="text-align: right">0</td></tr>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32831">#32831</a></td><td>Optimizer: Constant equality predicate (s = '') is not propagated into sibling conjuncts (length(s) &gt;= 3) to fold to Values[]</td><td><a href="https://github.com/2162174202-sudo">2162174202-sudo</a></td><td>8d 14h</td><td style="text-align: right">0</td></tr>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32823">#32823</a></td><td>Iceberg: `FOR VERSION AS OF` crashes with `ClassCastException: Integer cannot be cast to Long` in `IcebergSplitSource.getPartitionBlockValues` after widening a `truncate`-partitioned `INT` column to `BIGINT`</td><td><a href="https://github.com/2162174202-sudo">2162174202-sudo</a></td><td>8d 20h</td><td style="text-align: right">0</td></tr>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32808">#32808</a></td><td>Decimal operator docs show the rules from before 477</td><td><a href="https://github.com/iyamg">iyamg</a></td><td>9d 16h</td><td style="text-align: right">0</td></tr>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32806">#32806</a></td><td>SQL Server LIKE pushdown returns wrong rows when the pattern contains [</td><td><a href="https://github.com/rajaranjanmr">rajaranjanmr</a></td><td>9d 18h</td><td style="text-align: right">0</td></tr>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32795">#32795</a></td><td>Parquet reader rejects LZ4_RAW (pyarrow/DuckDB/Polars "lz4") and BROTLI files as malformed</td><td><a href="https://github.com/KathirK12">KathirK12</a></td><td>10d 0h</td><td style="text-align: right">0</td></tr>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32771">#32771</a></td><td>Iceberg $files table fails with "Cannot create org.apache.iceberg.aws.ApacheHttpClientConfigurations" on encrypted tables when it is the first KMS use after startup</td><td><a href="https://github.com/b-badis">b-badis</a></td><td>10d 14h</td><td style="text-align: right">0</td></tr>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32766">#32766</a></td><td>DROP TABLE fails for S3 Tables via Glue catalog federation (405) and leaves the table behind</td><td><a href="https://github.com/lozbrown">lozbrown</a></td><td>10d 18h</td><td style="text-align: right">0</td></tr>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32748">#32748</a></td><td>Remove grouping keys that are determined by other grouping keys</td><td><a href="https://github.com/shohamyamin">shohamyamin</a></td><td>11d 8h</td><td style="text-align: right">0</td></tr>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32747">#32747</a></td><td>Compute identical fragments once when a query repeats a common table expression</td><td><a href="https://github.com/shohamyamin">shohamyamin</a></td><td>11d 8h</td><td style="text-align: right">0</td></tr>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32746">#32746</a></td><td>Pre-aggregate rows below GroupId for GROUPING SETS, ROLLUP and CUBE</td><td><a href="https://github.com/shohamyamin">shohamyamin</a></td><td>11d 8h</td><td style="text-align: right">0</td></tr>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32728">#32728</a></td><td>NullPointerException on a Parquet LogicalType that Trino does not know</td><td><a href="https://github.com/KathirK12">KathirK12</a></td><td>11d 17h</td><td style="text-align: right">0</td></tr>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32726">#32726</a></td><td>Unannotated repeated groups (Parquet LIST backward-compatibility rule): ClassCastException, or all NULL inside a struct</td><td><a href="https://github.com/KathirK12">KathirK12</a></td><td>11d 17h</td><td style="text-align: right">0</td></tr>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32725">#32725</a></td><td>Parquet reader ignores FileMetaData.column_orders: statistics under an unknown order are used (wrong results / "Corrupted statistics")</td><td><a href="https://github.com/KathirK12">KathirK12</a></td><td>11d 17h</td><td style="text-align: right">0</td></tr>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32713">#32713</a></td><td>MySQL: tables with _ in the name are not found when NO_BACKSLASH_ESCAPES is set</td><td><a href="https://github.com/rajaranjanmr">rajaranjanmr</a></td><td>12d 0h</td><td style="text-align: right">0</td></tr>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32708">#32708</a></td><td>Parquet page indexes add a blocking read to every filtered split</td><td><a href="https://github.com/tbaeg">tbaeg</a></td><td>12d 16h</td><td style="text-align: right">0</td></tr>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32704">#32704</a></td><td>Variance functions give incorrect results for large input values</td><td><a href="https://github.com/piotrrzysko">piotrrzysko</a></td><td>12d 23h</td><td style="text-align: right">0</td></tr>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32700">#32700</a></td><td>Ordered window aggregates re-sort the frame even when the aggregate ORDER BY matches the window ORDER BY</td><td><a href="https://github.com/jiwen624">jiwen624</a></td><td>13d 9h</td><td style="text-align: right">0</td></tr>
-<tr><td><a href="https://github.com/trinodb/trino/issues/32681">#32681</a></td><td>CTAS failed on hive catalog backed by Hadoop viewfs: target directory already exists</td><td><a href="https://github.com/kafka171">kafka171</a></td><td>14d 13h</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/33078">#33078</a></td><td>Iceberg: Skip data files that cannot match $last_updated_sequence_number filters</td><td><a href="https://github.com/punkeel">punkeel</a></td><td>20h 44m</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/32982">#32982</a></td><td>Keep dictionary blocks across the exchange when flattening would exceed a page</td><td><a href="https://github.com/tbaeg">tbaeg</a></td><td>3d 10h</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/32981">#32981</a></td><td>Support persistent filesystem caching for elastic Trino clusters</td><td><a href="https://github.com/arturmkr">arturmkr</a></td><td>3d 10h</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/32969">#32969</a></td><td>Coordinator scheduler spins when workers are draining</td><td><a href="https://github.com/gjesse">gjesse</a></td><td>3d 13h</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/32937">#32937</a></td><td>Avro table with HTTP `avro_schema_url` fails with "Cannot parse &lt;null&gt; schema" when `fs.cache.enabled=true`</td><td><a href="https://github.com/cjunsu">cjunsu</a></td><td>5d 1h</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/32931">#32931</a></td><td>Parquet INT96 filters drop matching rows on files from parquet-mr before 1.8.0 (PARQUET-251 statistics)</td><td><a href="https://github.com/KathirK12">KathirK12</a></td><td>5d 4h</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/32915">#32915</a></td><td>Iceberg INSERT fails with "Unsupported Hive type: variant" when sorted_by is enabled</td><td><a href="https://github.com/RaulBSC">RaulBSC</a></td><td>5d 19h</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/32912">#32912</a></td><td>Support the Druid JDBC driver in Druid connector</td><td><a href="https://github.com/seokyoung-naver">seokyoung-naver</a></td><td>5d 23h</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/32905">#32905</a></td><td>Iceberg REST catalog: opt-in conditional table loading (ETag) that works across queries</td><td><a href="https://github.com/vmaksimenko">vmaksimenko</a></td><td>6d 9h</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/32873">#32873</a></td><td>ORC writer silently corrupts BIGINT values: PATCHED_BASE base width overflows its header field when |min| ≥ 2^56 (ORC-616 fix missing)</td><td><a href="https://github.com/jakelong95">jakelong95</a></td><td>8d 6h</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/32862">#32862</a></td><td>Pinot connector: target-segment-page-size is ignored for gRPC reads, and gRPC streams are not cancelled on close</td><td><a href="https://github.com/wilsontw0423-design">wilsontw0423-design</a></td><td>8d 20h</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/32853">#32853</a></td><td>Delta Lake connector does not skip files on nested ROW/STRUCT field predicates even when _delta_log contains nested min/max statistics</td><td><a href="https://github.com/2162174202-sudo">2162174202-sudo</a></td><td>9d 2h</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/32835">#32835</a></td><td>Iceberg v3: Reading nested struct fields with `initial-default` silently returns `NULL` instead of the default value, causing wrong query results</td><td><a href="https://github.com/2162174202-sudo">2162174202-sudo</a></td><td>9d 13h</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/32831">#32831</a></td><td>Optimizer: Constant equality predicate (s = '') is not propagated into sibling conjuncts (length(s) &gt;= 3) to fold to Values[]</td><td><a href="https://github.com/2162174202-sudo">2162174202-sudo</a></td><td>9d 14h</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/32823">#32823</a></td><td>Iceberg: `FOR VERSION AS OF` crashes with `ClassCastException: Integer cannot be cast to Long` in `IcebergSplitSource.getPartitionBlockValues` after widening a `truncate`-partitioned `INT` column to `BIGINT`</td><td><a href="https://github.com/2162174202-sudo">2162174202-sudo</a></td><td>9d 20h</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/32808">#32808</a></td><td>Decimal operator docs show the rules from before 477</td><td><a href="https://github.com/iyamg">iyamg</a></td><td>10d 16h</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/32806">#32806</a></td><td>SQL Server LIKE pushdown returns wrong rows when the pattern contains [</td><td><a href="https://github.com/rajaranjanmr">rajaranjanmr</a></td><td>10d 18h</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/32795">#32795</a></td><td>Parquet reader rejects LZ4_RAW (pyarrow/DuckDB/Polars "lz4") and BROTLI files as malformed</td><td><a href="https://github.com/KathirK12">KathirK12</a></td><td>11d 0h</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/32771">#32771</a></td><td>Iceberg $files table fails with "Cannot create org.apache.iceberg.aws.ApacheHttpClientConfigurations" on encrypted tables when it is the first KMS use after startup</td><td><a href="https://github.com/b-badis">b-badis</a></td><td>11d 14h</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/32766">#32766</a></td><td>DROP TABLE fails for S3 Tables via Glue catalog federation (405) and leaves the table behind</td><td><a href="https://github.com/lozbrown">lozbrown</a></td><td>11d 18h</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/32748">#32748</a></td><td>Remove grouping keys that are determined by other grouping keys</td><td><a href="https://github.com/shohamyamin">shohamyamin</a></td><td>12d 8h</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/32747">#32747</a></td><td>Compute identical fragments once when a query repeats a common table expression</td><td><a href="https://github.com/shohamyamin">shohamyamin</a></td><td>12d 8h</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/32746">#32746</a></td><td>Pre-aggregate rows below GroupId for GROUPING SETS, ROLLUP and CUBE</td><td><a href="https://github.com/shohamyamin">shohamyamin</a></td><td>12d 8h</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/32728">#32728</a></td><td>NullPointerException on a Parquet LogicalType that Trino does not know</td><td><a href="https://github.com/KathirK12">KathirK12</a></td><td>12d 17h</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/32726">#32726</a></td><td>Unannotated repeated groups (Parquet LIST backward-compatibility rule): ClassCastException, or all NULL inside a struct</td><td><a href="https://github.com/KathirK12">KathirK12</a></td><td>12d 17h</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/32725">#32725</a></td><td>Parquet reader ignores FileMetaData.column_orders: statistics under an unknown order are used (wrong results / "Corrupted statistics")</td><td><a href="https://github.com/KathirK12">KathirK12</a></td><td>12d 17h</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/32713">#32713</a></td><td>MySQL: tables with _ in the name are not found when NO_BACKSLASH_ESCAPES is set</td><td><a href="https://github.com/rajaranjanmr">rajaranjanmr</a></td><td>13d 0h</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/32708">#32708</a></td><td>Parquet page indexes add a blocking read to every filtered split</td><td><a href="https://github.com/tbaeg">tbaeg</a></td><td>13d 16h</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/32704">#32704</a></td><td>Variance functions give incorrect results for large input values</td><td><a href="https://github.com/piotrrzysko">piotrrzysko</a></td><td>13d 23h</td><td style="text-align: right">0</td></tr>
+<tr><td><a href="https://github.com/trinodb/trino/issues/32700">#32700</a></td><td>Ordered window aggregates re-sort the frame even when the aggregate ORDER BY matches the window ORDER BY</td><td><a href="https://github.com/jiwen624">jiwen624</a></td><td>14d 9h</td><td style="text-align: right">0</td></tr>
 </tbody>
 </table>
 
-[query](https://github.com/trinodb/reports/blob/7db8302daa05580398529cafbc03408263536cb5/sql/community/08-unanswered-issues.sql)
+[query](https://github.com/trinodb/reports/blob/8d31932710c5341e84a15f22f4c8250f2e571304/sql/community/08-unanswered-issues.sql)
 
 ## What do users ask for?
 
@@ -295,7 +295,7 @@ Maintainers: this is the demand to plan for. Contributors: these are changes tha
 </tbody>
 </table>
 
-[query](https://github.com/trinodb/reports/blob/7db8302daa05580398529cafbc03408263536cb5/sql/community/09-most-wanted-issues.sql)
+[query](https://github.com/trinodb/reports/blob/8d31932710c5341e84a15f22f4c8250f2e571304/sql/community/09-most-wanted-issues.sql)
 
 ## Which areas get the most issues?
 
@@ -332,11 +332,11 @@ A label with a growing backlog needs an owner. Labels like good first issue are 
 <tr><td>sqlserver</td><td style="text-align: right">2</td><td style="text-align: right">1</td><td style="text-align: right">0</td><td>▲ +1</td></tr>
 <tr><td>user experience</td><td style="text-align: right">2</td><td style="text-align: right">0</td><td style="text-align: right">0</td><td>= 0</td></tr>
 <tr><td>RELEASE-BLOCKER</td><td style="text-align: right">1</td><td style="text-align: right">14</td><td style="text-align: right">13</td><td>▲ +1</td></tr>
-<tr><td>No label</td><td style="text-align: right">1589</td><td style="text-align: right">552</td><td style="text-align: right">360</td><td>▲ +192</td></tr>
+<tr><td>No label</td><td style="text-align: right">1597</td><td style="text-align: right">561</td><td style="text-align: right">361</td><td>▲ +200</td></tr>
 </tbody>
 </table>
 
-[query](https://github.com/trinodb/reports/blob/7db8302daa05580398529cafbc03408263536cb5/sql/community/10-issues-by-label.sql)
+[query](https://github.com/trinodb/reports/blob/8d31932710c5341e84a15f22f4c8250f2e571304/sql/community/10-issues-by-label.sql)
 
 ## How active is Slack?
 
@@ -360,7 +360,7 @@ Joining or leaving a channel isn't counted as a message. A channel that gets qui
  kubernetes        | ..▄..▄...........█▄....... |        3 | ▲ +50%  | ..█..█...........██....... |      2 | = 0%    
 (12 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/7db8302daa05580398529cafbc03408263536cb5/sql/community/11-slack-activity.sql)
+[query](https://github.com/trinodb/reports/blob/8d31932710c5341e84a15f22f4c8250f2e571304/sql/community/11-slack-activity.sql)
 
 ## Who joins the Slack channels?
 
@@ -383,7 +383,7 @@ The weekly sync sees a member join or leave only on its next run, so the times a
  trino-gateway-dev |         326 |     51 |    2 | ▲ +49  | ▅██▂▄▂▃▃▄▂▃▁           | .....▁.▁....   
 (11 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/7db8302daa05580398529cafbc03408263536cb5/sql/community/12-slack-members.sql)
+[query](https://github.com/trinodb/reports/blob/8d31932710c5341e84a15f22f4c8250f2e571304/sql/community/12-slack-members.sql)
 
 ## Are questions on Slack answered?
 
@@ -410,7 +410,7 @@ An older sync saved the replies until August 2026, and missed some of them, so o
 </tbody>
 </table>
 
-[query](https://github.com/trinodb/reports/blob/7db8302daa05580398529cafbc03408263536cb5/sql/community/13-slack-questions-answered.sql)
+[query](https://github.com/trinodb/reports/blob/8d31932710c5341e84a15f22f4c8250f2e571304/sql/community/13-slack-questions-answered.sql)
 
 ## Slack questions without an answer
 
@@ -435,7 +435,7 @@ Look through these channels for questions without a reply in their thread: even 
  2026-09-14 |         3 |        0 | 0%    | ██████████████████████████████ |                           0 |                    0 
 (13 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/7db8302daa05580398529cafbc03408263536cb5/sql/community/14-slack-unanswered-questions.sql)
+[query](https://github.com/trinodb/reports/blob/8d31932710c5341e84a15f22f4c8250f2e571304/sql/community/14-slack-unanswered-questions.sql)
 
 ## When is the Slack community awake?
 
@@ -454,7 +454,7 @@ Ask when the cells are dark to get a quick answer; the next report shows where p
  Sunday    | ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ |      191 | 16:00        
 (7 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/7db8302daa05580398529cafbc03408263536cb5/sql/community/15-slack-busy-hours.sql)
+[query](https://github.com/trinodb/reports/blob/8d31932710c5341e84a15f22f4c8250f2e571304/sql/community/15-slack-busy-hours.sql)
 
 ## Where do people on Slack live?
 
@@ -465,14 +465,14 @@ Read it with the hours above: a question asked in the working hours of a large r
   Region  | People | Share |          People chart          |   Offsets   |                 Most common time zones                 
 ----------+--------+-------+--------------------------------+-------------+--------------------------------------------------------
  Asia     |    174 | 39%   | ██████████████████████████████ | UTC+2 to +9 | Asia/Kolkata, Asia/Jerusalem, Asia/Seoul               
- Americas |    127 | 29%   | ██████████████████████         | UTC-8 to -3 | America/New_York, America/Los_Angeles, America/Chicago 
  Europe   |    127 | 29%   | ██████████████████████         | UTC+0 to +3 | Europe/Amsterdam, Europe/London, Europe/Warsaw         
+ Americas |    127 | 29%   | ██████████████████████         | UTC-8 to -3 | America/New_York, America/Los_Angeles, America/Chicago 
  Africa   |      7 | 2%    | █                              | UTC+0 to +3 | Africa/Casablanca, Africa/Nairobi, Africa/Cairo        
  Oceania  |      1 | 0%    | ▏                              | UTC+10      | Australia/Brisbane                                     
  Not set  |      5 | 1%    | █                              | UTC+0       |                                                        
 (6 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/7db8302daa05580398529cafbc03408263536cb5/sql/community/16-slack-time-zones.sql)
+[query](https://github.com/trinodb/reports/blob/8d31932710c5341e84a15f22f4c8250f2e571304/sql/community/16-slack-time-zones.sql)
 
 ## Who helps others on Slack?
 
@@ -502,6 +502,6 @@ Thank them, and if you know the answer to a question in troubleshooting or begin
 </tbody>
 </table>
 
-[query](https://github.com/trinodb/reports/blob/7db8302daa05580398529cafbc03408263536cb5/sql/community/17-slack-top-helpers.sql)
+[query](https://github.com/trinodb/reports/blob/8d31932710c5341e84a15f22f4c8250f2e571304/sql/community/17-slack-top-helpers.sql)
 
-Generated on Sat Dec 26 06:14:23 UTC 2026
+Generated on Sun Dec 27 06:14:15 UTC 2026
