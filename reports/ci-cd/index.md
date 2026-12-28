@@ -10,12 +10,12 @@ A merge queue or nightly run that fails points to a broken or flaky test on mast
 <pre><code>
   Started by  | Runs, 7 days | Change | Passed, 7 days | Previous 7 days | 30 days | Cancelled | Re-run | Passed per day, 30 days chart  
 --------------+--------------+--------+----------------+-----------------+---------+-----------+--------+--------------------------------
- merge queue  |          277 | ▲ +40% | 56%            | 76%             | 70%     | 24%       | 2%     | █████▆▄ ▇▇▆█▇█▅▆██▇▅▆▅█▇▆▄█▆▄▄ 
- pull request |          574 | ▼ -1%  | 82%            | 77%             | 79%     | 8%        | 25%    | ▇▇▇▇█▆▇▇▇▇▆▇▇▆▇▆▆▇▇▇▆▆▇▇▇▇▇█▇▇ 
+ merge queue  |          329 | ▲ +66% | 53%            | 76%             | 68%     | 29%       | 2%     | █████▆▄ ▇▇▆█▇█▅▆██▇▅▆▅█▇▆▄█▆▄▃ 
+ pull request |          595 | ▲ +2%  | 81%            | 77%             | 79%     | 8%        | 25%    | ▇▇▇▇█▆▇▇▇▇▆▇▇▆▇▆▆▇▇▇▆▆▇▇▇▇▇█▇▇ 
  scheduled    |            7 | = 0%   | 60%            | 57%             | 75%     | 29%       | 0%     | ████████..█████████.█..█.██ .  
 (3 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/37be44cb86b1a1ec6cf0713b4a2d57f1b9a62ed5/sql/ci-cd/01-health.sql)
+[query](https://github.com/trinodb/reports/blob/300fec88bd02421eff554c6a933049f4287905d4/sql/ci-cd/01-health.sql)
 
 ## Merge queue outcomes per week
 
@@ -25,7 +25,7 @@ A low success rate means that pull requests that passed their own checks fail af
 <pre><code>
     Week    | Runs | Passed | Failed | Cancelled | Success rate |     Passed, failed, cancelled chart      
 ------------+------+--------+--------+-----------+--------------+------------------------------------------
- 2026-12-28 |   27 |      8 |     12 |         7 | 40%          | ████████████▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒░░░░░░░░░░ 
+ 2026-12-28 |   79 |     16 |     29 |        34 | 36%          | ████████▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒░░░░░░░░░░░░░░░░░ 
  2026-12-21 |  266 |    124 |     82 |        60 | 60%          | ███████████████████▒▒▒▒▒▒▒▒▒▒▒▒░░░░░░░░░ 
  2026-12-14 |  195 |    115 |     42 |        38 | 73%          | ████████████████████████▒▒▒▒▒▒▒▒░░░░░░░░ 
  2026-12-07 |   96 |     70 |     18 |         8 | 80%          | █████████████████████████████▒▒▒▒▒▒▒▒░░░ 
@@ -40,7 +40,7 @@ A low success rate means that pull requests that passed their own checks fail af
  2026-10-05 |  161 |     94 |     43 |        24 | 69%          | ███████████████████████▒▒▒▒▒▒▒▒▒▒▒░░░░░░ 
 (13 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/37be44cb86b1a1ec6cf0713b4a2d57f1b9a62ed5/sql/ci-cd/02-merge-queue-outcomes.sql)
+[query](https://github.com/trinodb/reports/blob/300fec88bd02421eff554c6a933049f4287905d4/sql/ci-cd/02-merge-queue-outcomes.sql)
 
 ## Which jobs fail in the merge queue and nightly runs
 
@@ -50,34 +50,34 @@ Failure rate is failed / (passed + failed) runs of the job, re-runs included. On
 <pre><code>
                       Job                      | Failures | In merge queue | In nightly | Failure rate | Failures per day chart 
 -----------------------------------------------+----------+----------------+------------+--------------+------------------------
- pt (SuiteDeltaLakeDatabricks18)               |       35 |             34 |          1 | 12%          | ...▁▂▆...▄..█▄         
+ pt (SuiteDeltaLakeDatabricks18)               |       45 |             44 |          1 | 14%          | ...▁▁▄...▃..▆█         
  test-other-modules                            |       16 |             15 |          1 | 4%           | ...▁..▁..▁.▁█.         
  maven-checks 28-ea                            |       13 |             13 |          0 | 5%           | .........█....         
  test (testing/trino-faul...ant-hive-adaptive) |        6 |              5 |          1 | 2%           | ..▄█.▄.▄▄.....         
  test (testing/trino-tests, test-core)         |        6 |              6 |          0 | 2%           | ...▄....▄▄▄.█.         
  test (plugin/trino-mysql)                     |        6 |              6 |          0 | 2%           | .........█.▄▄█         
+ test (plugin/trino-cassandra)                 |        6 |              6 |          0 | 2%           | ...▄▄....▄..▄█         
  test (lib/trino-filesyst...blob-cache-memory) |        6 |              6 |          0 | 2%           | ..▃█▆.........         
- test (plugin/trino-mongodb)                   |        6 |              6 |          0 | 2%           | ...▄▄....█..█.         
- test (client/trino-jdbc,...core/trino-web-ui) |        6 |              5 |          1 | 2%           | ..▄▄..▄▄....█.         
+ test (plugin/trino-mongodb)                   |        6 |              6 |          0 | 1%           | ...▄▄....█..█.         
+ test (client/trino-jdbc,...core/trino-web-ui) |        6 |              5 |          1 | 1%           | ..▄▄..▄▄....█.         
  test (plugin/trino-hive, test-core)           |        5 |              5 |          0 | 2%           | ...▃....█▃....         
- test (plugin/trino-cassandra)                 |        4 |              4 |          0 | 1%           | ...██....█..█.         
- test (plugin/trino-oracle)                    |        4 |              3 |          1 | 1%           | .....▄...█..▄.         
+ test (plugin/trino-bigquery)                  |        5 |              4 |          1 | 1%           | ...▄........██         
+ test (plugin/trino-oracle)                    |        5 |              4 |          1 | 1%           | .....▄...█..▄▄         
  test (plugin/trino-delta-lake, test-core)     |        3 |              3 |          0 | 1%           | ...▄.█........         
  test (plugin/trino-iceberg, test-core)        |        3 |              3 |          0 | 1%           | ....█.......██         
- test (plugin/trino-bigquery)                  |        3 |              2 |          1 | 1%           | ...▄........█.         
+ test (plugin/trino-iceberg, cloud-tests)      |        3 |              3 |          0 | 1%           | .....▄.......█         
  test (plugin/trino-opensearch)                |        2 |              2 |          0 | 1%           | ............██         
  test (plugin/trino-sqlserver)                 |        2 |              2 |          0 | 1%           | ....█....█....         
- test (plugin/trino-elasticsearch)             |        2 |              2 |          0 | 1%           | ............██         
+ test (plugin/trino-elasticsearch)             |        2 |              2 |          0 | &lt;1%          | ............██         
  artifact-checks                               |        2 |              2 |          0 | &lt;1%          | █...█.........         
  pt (SuiteDeltaLakeAlluxioCaching)             |        1 |              1 |          0 | 3%           | █.............         
  test (plugin/trino-delta-lake)                |        1 |              1 |          0 | 2%           | █.............         
- test (plugin/trino-iceberg, test-orc)         |        1 |              1 |          0 | 1%           | ............█.         
+ test (plugin/trino-iceberg, test-orc)         |        1 |              1 |          0 | &lt;1%          | ............█.         
+ test (testing/trino-test...rotocol-retrieval) |        1 |              1 |          0 | &lt;1%          | .............█         
  test (plugin/trino-faker...in/trino-redshift) |        1 |              1 |          0 | &lt;1%          | .........█....         
- test (plugin/trino-hive,...tore-and-datalake) |        1 |              1 |          0 | &lt;1%          | ............█.         
- pt (SuiteCompatibility)                       |        1 |              1 |          0 | &lt;1%          | .............█         
 (25 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/37be44cb86b1a1ec6cf0713b4a2d57f1b9a62ed5/sql/ci-cd/03-failing-jobs.sql)
+[query](https://github.com/trinodb/reports/blob/300fec88bd02421eff554c6a933049f4287905d4/sql/ci-cd/03-failing-jobs.sql)
 
 ## How long a CI run takes
 
@@ -87,22 +87,22 @@ A pull request is tested twice: once on its own, and again in the merge queue be
 <pre><code>
     Week    | PR runs | PR median | PR P90  | Pull request chart | Queue runs | Queue median | Queue P90 |    Merge queue chart     
 ------------+---------+-----------+---------+--------------------+------------+--------------+-----------+--------------------------
- 2026-12-28 |       2 | 33m 48s   | 33m 48s | █████████          |          8 | 22m 13s      | 49m 48s   | ██████░░░░░░░            
- 2026-12-21 |     348 | 16m 55s   | 36m 16s | ████░░░░░░         |        123 | 19m 31s      | 33m 44s   | █████░░░░                
- 2026-12-14 |     363 | 25m 40s   | 32m 44s | ███████░░          |        115 | 26m 32s      | 33m 44s   | ███████░░                
- 2026-12-07 |     197 | 34m 34s   | 38m 27s | █████████░         |         70 | 45m 01s      | 1h 02m    | ████████████░░░░         
- 2026-11-30 |     206 | 34m 50s   | 39m 31s | █████████░         |         60 | 48m 13s      | 1h 19m    | █████████████░░░░░░░░    
- 2026-11-23 |     200 | 34m 19s   | 37m 36s | █████████░         |         68 | 40m 44s      | 1h 25m    | ███████████░░░░░░░░░░░░  
- 2026-11-16 |     264 | 36m 10s   | 41m 11s | ██████████░        |         85 | 50m 37s      | 1h 08m    | █████████████░░░░░       
- 2026-11-09 |     200 | 36m 16s   | 40m 35s | ██████████░        |         75 | 46m 23s      | 1h 23m    | ████████████░░░░░░░░░░   
+ 2026-12-28 |      13 | 15m 25s   | 20m 20s | ████░              |         16 | 24m 19s      | 49m 30s   | ██████░░░░░░░            
+ 2026-12-21 |     348 | 16m 56s   | 36m 20s | ████░░░░░░         |        123 | 19m 34s      | 33m 44s   | █████░░░░                
+ 2026-12-14 |     363 | 25m 25s   | 32m 45s | ███████░░          |        115 | 26m 21s      | 33m 44s   | ███████░░                
+ 2026-12-07 |     197 | 34m 35s   | 38m 32s | █████████░         |         70 | 45m 14s      | 1h 02m    | ████████████░░░░         
+ 2026-11-30 |     206 | 34m 49s   | 39m 31s | █████████░         |         60 | 48m 13s      | 1h 19m    | █████████████░░░░░░░░    
+ 2026-11-23 |     200 | 34m 18s   | 37m 42s | █████████░         |         68 | 40m 44s      | 1h 25m    | ███████████░░░░░░░░░░░░  
+ 2026-11-16 |     264 | 36m 07s   | 41m 08s | █████████░░        |         85 | 50m 43s      | 1h 08m    | █████████████░░░░░       
+ 2026-11-09 |     200 | 36m 17s   | 40m 21s | ██████████░        |         75 | 46m 23s      | 1h 23m    | ████████████░░░░░░░░░░   
  2026-11-02 |     171 | 36m 42s   | 44m 05s | ██████████░░       |         59 | 48m 20s      | 1h 05m    | █████████████░░░░        
- 2026-10-26 |     263 | 35m 48s   | 41m 31s | █████████░░        |         76 | 53m 08s      | 1h 07m    | ██████████████░░░░       
- 2026-10-19 |     163 | 38m 01s   | 45m 05s | ██████████░░       |         72 | 52m 40s      | 1h 10m    | ██████████████░░░░░      
- 2026-10-12 |     162 | 37m 24s   | 41m 35s | ██████████░        |         74 | 1h 02m       | 1h 31m    | █████████████████░░░░░░░ 
- 2026-10-05 |     195 | 37m 41s   | 41m 30s | ██████████░        |         93 | 52m 25s      | 1h 28m    | ██████████████░░░░░░░░░  
+ 2026-10-26 |     263 | 35m 52s   | 41m 30s | █████████░░        |         76 | 53m 08s      | 1h 07m    | ██████████████░░░░       
+ 2026-10-19 |     163 | 38m 00s   | 45m 05s | ██████████░░       |         72 | 52m 40s      | 1h 10m    | ██████████████░░░░░      
+ 2026-10-12 |     162 | 37m 26s   | 41m 35s | ██████████░        |         74 | 1h 02m       | 1h 31m    | █████████████████░░░░░░░ 
+ 2026-10-05 |     195 | 37m 40s   | 41m 30s | ██████████░        |         93 | 52m 29s      | 1h 28m    | ██████████████░░░░░░░░░  
 (13 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/37be44cb86b1a1ec6cf0713b4a2d57f1b9a62ed5/sql/ci-cd/04-run-duration.sql)
+[query](https://github.com/trinodb/reports/blob/300fec88bd02421eff554c6a933049f4287905d4/sql/ci-cd/04-run-duration.sql)
 
 ## Runner hours per week
 
@@ -112,7 +112,7 @@ What CI costs: the time all jobs of all workflows ran on GitHub runners, by what
 <pre><code>
     Week    | Runner hours | Pull requests | Merge queue | Nightly | Merged PRs | Hours per merged PR |       Runner hours chart       
 ------------+--------------+---------------+-------------+---------+------------+---------------------+--------------------------------
- 2026-12-28 |          426 | 22%           | 74%         | 3%      |          7 |                  61 | ▓                              
+ 2026-12-28 |         1150 | 25%           | 74%         | 1%      |         10 |                 115 | █▓▓▓                           
  2026-12-21 |         9370 | 69%           | 29%         | 1%      |        107 |                  88 | █████████████████████▓▓▓▓▓▓▓▓▓ 
  2026-12-14 |         8845 | 74%           | 24%         | 1%      |        111 |                  80 | █████████████████████▓▓▓▓▓▓▓   
  2026-12-07 |         5298 | 72%           | 26%         | 2%      |         70 |                  76 | ████████████▓▓▓▓▒              
@@ -122,7 +122,7 @@ What CI costs: the time all jobs of all workflows ran on GitHub runners, by what
  2026-11-09 |         5949 | 65%           | 32%         | 2%      |         74 |                  80 | ████████████▓▓▓▓▓▓▒            
 (8 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/37be44cb86b1a1ec6cf0713b4a2d57f1b9a62ed5/sql/ci-cd/05-runner-hours.sql)
+[query](https://github.com/trinodb/reports/blob/300fec88bd02421eff554c6a933049f4287905d4/sql/ci-cd/05-runner-hours.sql)
 
 ## Which jobs take the most runner time
 
@@ -132,39 +132,39 @@ Change compares the median of the last 7 days with the 23 days before. Each char
 <pre><code>
                    Job                    | Runs | Passed | Median  |   P90   | Hours | Share | Change | Median per day, 30 days chart  
 ------------------------------------------+------+--------+---------+---------+-------+-------+--------+--------------------------------
- test (testing/trino-f...t-tolerant-hive) | 2483 | 99%    | 14m 15s | 23m 03s |   585 | 2.0%  | ▼ -55% | ██████▇▇████████▇▇▆▄▄▄▅▄▄▄▃▃▃▃ 
- pt (SuiteIceberg)                        | 2258 | 100%   | 7m 19s  | 27m 50s |   524 | 1.8%  | ▼ -73% | █████████████████▃▃▃▂▂▂▂▂▂▂▂▂▂ 
- maven-checks 25.0.5.1.2                  | 2691 | 97%    | 12m 25s | 14m 36s |   519 | 1.8%  | = 0%   | ▇█████▇██▇█▇██▇▇▇█▇▇████▇█▇██▇ 
- maven-checks 27                          | 2691 | 97%    | 12m 02s | 14m 40s |   515 | 1.8%  | ▲ +3%  | █▇█▇██████▇█▇██▅▇██▇█▇██▇██▇█▇ 
- pt (SuiteDeltaLakeDatabricks18)          | 1219 | 85%    | 17m 46s | 46m 49s |   515 | 1.8%  | ▼ -14% | █▃▄▄▄▅▄▄▃▄▄▄▄▄▃▃▁▁▁▁▁▂▂▁▂▂▂▂▂▃ 
- pt (SuiteDeltaLakeOss)                   | 2171 | 99%    | 8m 28s  | 26m 56s |   487 | 1.7%  | ▼ -60% | ██▇▇███▆█████▇▇▇█▃▃▃▃▃▃▃▃▃▃▃▃▃ 
- test (testing/trino-f...olerant-iceberg) | 2483 | 99%    | 11m 31s | 15m 06s |   460 | 1.6%  | ▼ -27% | █████████████▇██▇▇▇▆▆▆▆▆▆▆▆▅▅▆ 
- pt (SuiteIcebergVariants)                | 2263 | 100%   | 10m 05s | 17m 42s |   453 | 1.5%  | ▼ -45% | █████████████████▅▅▅▅▅▅▅▅▅▅▅▅▅ 
+ test (testing/trino-f...t-tolerant-hive) | 2553 | 99%    | 13m 55s | 23m 01s |   594 | 2.0%  | ▼ -55% | ██████▇▇████████▇▇▆▄▄▄▅▄▄▄▃▃▃▃ 
+ pt (SuiteDeltaLakeDatabricks18)          | 1276 | 84%    | 17m 53s | 46m 26s |   534 | 1.8%  | ▼ -14% | █▃▄▄▄▅▄▄▃▄▄▄▄▄▃▃▁▁▁▁▁▂▂▁▂▂▂▂▂▂ 
+ maven-checks 25.0.5.1.2                  | 2764 | 97%    | 12m 24s | 14m 36s |   533 | 1.8%  | ▼ -1%  | ▇█████▇██▇█▇██▇▇▇█▇▇████▇█▇██▇ 
+ pt (SuiteIceberg)                        | 2321 | 100%   | 7m 17s  | 27m 46s |   531 | 1.8%  | ▼ -73% | █████████████████▃▃▃▂▂▂▂▂▂▂▂▂▂ 
+ maven-checks 27                          | 2764 | 97%    | 12m 04s | 14m 40s |   529 | 1.8%  | ▲ +2%  | █▇█▇██████▇█▇██▅▇██▇█▇██▇██▇█▇ 
+ pt (SuiteDeltaLakeOss)                   | 2231 | 99%    | 8m 25s  | 26m 53s |   494 | 1.6%  | ▼ -60% | ██▇▇███▆█████▇▇▇█▃▃▃▃▃▃▃▃▃▃▃▃▃ 
+ test (testing/trino-f...olerant-iceberg) | 2553 | 99%    | 11m 26s | 15m 05s |   469 | 1.6%  | ▼ -27% | █████████████▇██▇▇▇▆▆▆▆▆▆▆▆▅▅▅ 
+ pt (SuiteIcebergVariants)                | 2326 | 100%   | 10m 03s | 17m 40s |   462 | 1.5%  | ▼ -45% | █████████████████▅▅▅▅▅▅▅▅▅▅▅▅▅ 
  maven-checks 28-ea                       | 2303 | 95%    | 12m 07s | 14m 56s |   439 | 1.5%  | ▼ -2%  | ▇████████▇▇▇▇▇▇▅▇▇▇▇███▇▇▇     
- test (plugin/trino-iceberg)              | 1160 | 97%    | 24m 37s | 28m 49s |   433 | 1.5%  | ▼ -7%  | ██████▇▇████▇▇▇█▇▇▇      ▇     
- test (plugin/trino-hive, fte-tests)      | 2203 | 99%    | 10m 29s | 16m 50s |   425 | 1.4%  | ▼ -42% | ███████████████▇▇▇▇▅▅▅▅▅▄▄▄▄▄▄ 
- test-other-modules                       | 2697 | 96%    | 10m 21s | 15m 25s |   423 | 1.4%  | ▼ -19% | ▇█████▇█▇▇████▇▇▇▇█▇██▇▇▆▆▆▆▆▆ 
- artifact-checks                          | 2686 | 98%    | 10m 07s | 11m 17s |   418 | 1.4%  | ▼ -1%  | ██████████████████████████████ 
- pt (SuiteHiveTransactional)              | 2125 | 100%   | 6m 11s  | 22m 51s |   418 | 1.4%  | ▼ -74% | █████████████████▃▃▂▂▂▂▃▃▃▂▂▂▃ 
- test (plugin/trino-oracle)               | 2039 | 99%    | 13m 33s | 16m 14s |   403 | 1.4%  | ▼ -43% | ███████████████████▇███▇▅▅▅▄▅▅ 
- test (plugin/trino-postgresql)           | 2035 | 99%    | 11m 52s | 16m 30s |   398 | 1.4%  | ▼ -25% | ███████████████▇▆▆▆▆▆▆▆▆▅▅▅▅▅▅ 
- test (plugin/trino-de...lake, fte-tests) | 2273 | 99%    | 9m 59s  | 14m 28s |   397 | 1.3%  | ▼ -34% | ██████████████████▇▅▆▆▅▅▅▅▅▅▅▅ 
- pt (SuiteCompatibility)                  | 2262 | 100%   | 10m 55s | 12m 11s |   396 | 1.3%  | ▼ -1%  | ██████████████████████████████ 
- test (plugin/trino-druid)                | 2023 | 99%    | 9m 23s  | 21m 12s |   392 | 1.3%  | ▼ -20% | ███████████████▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄ 
+ test (plugin/trino-hive, fte-tests)      | 2267 | 99%    | 10m 16s | 16m 50s |   434 | 1.4%  | ▼ -42% | ███████████████▇▇▇▇▅▅▅▅▅▄▄▄▄▄▄ 
+ test-other-modules                       | 2770 | 96%    | 10m 22s | 15m 22s |   433 | 1.4%  | ▼ -18% | ▇█████▇█▇▇████▇▇▇▇█▇██▇▇▆▆▆▆▆▆ 
+ test (plugin/trino-iceberg)              | 1160 | 97%    | 24m 37s | 28m 49s |   433 | 1.4%  | ▼ -7%  | ██████▇▇████▇▇▇█▇▇▇      ▇     
+ artifact-checks                          | 2759 | 98%    | 10m 07s | 11m 16s |   429 | 1.4%  | ▼ -1%  | ██████████████████████████████ 
+ pt (SuiteHiveTransactional)              | 2185 | 100%   | 6m 08s  | 22m 50s |   424 | 1.4%  | ▼ -74% | █████████████████▃▃▂▂▂▂▃▃▃▂▂▂▃ 
+ test (plugin/trino-oracle)               | 2099 | 99%    | 13m 25s | 16m 12s |   411 | 1.4%  | ▼ -43% | ███████████████████▇███▇▅▅▅▄▅▅ 
+ test (plugin/trino-postgresql)           | 2095 | 99%    | 11m 48s | 16m 26s |   407 | 1.4%  | ▼ -25% | ███████████████▇▆▆▆▆▆▆▆▆▅▅▅▅▅▅ 
+ pt (SuiteCompatibility)                  | 2325 | 100%   | 10m 55s | 12m 11s |   407 | 1.4%  | = 0%   | ██████████████████████████████ 
+ test (plugin/trino-de...lake, fte-tests) | 2338 | 99%    | 9m 46s  | 14m 27s |   405 | 1.3%  | ▼ -35% | ██████████████████▇▅▆▆▅▅▅▅▅▅▅▅ 
+ test (plugin/trino-druid)                | 2083 | 99%    | 9m 22s  | 21m 09s |   400 | 1.3%  | ▼ -20% | ███████████████▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄ 
+ test-jdbc-compatibility                  | 2749 | 99%    | 10m 13s | 12m 13s |   393 | 1.3%  | ▼ -3%  | ▇▇█▇▇█▇█▇▆██▇▇█▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 
  test (testing/trino-tests)               | 1039 | 96%    | 24m 11s | 29m 20s |   389 | 1.3%  |        | █▇▇▇█▇▇█▇▇██▇█▇▇▇▇             
- test-jdbc-compatibility                  | 2676 | 99%    | 10m 15s | 12m 14s |   383 | 1.3%  | ▼ -2%  | ▇▇█▇▇█▇█▇▆██▇▇█▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 
- test (plugin/trino-mysql)                | 2024 | 98%    | 11m 37s | 14m 17s |   371 | 1.3%  | ▼ -17% | ████████████████▇▇▇▇▇▇▇▇▆▆▆▇▆▇ 
- test (lib/trino-files...ob-cache-memory) | 2029 | 98%    | 10m 41s | 14m 44s |   366 | 1.2%  | ▼ -27% | ██████████████████▇▆▆▆▆▆▆▆▆▆▆▆ 
- test (plugin/trino-iceberg, fte-tests)   | 2346 | 99%    | 9m 04s  | 13m 27s |   365 | 1.2%  | ▼ -45% | █████████████████▇▇▅▅▅▅▅▄▅▄▅▅▅ 
- test (plugin/trino-lakehouse)            | 2410 | 99%    | 9m 30s  | 11m 00s |   365 | 1.2%  | ▼ -4%  | ████████████████▇█▇▇▇▇█▇▇▇▇█▇▇ 
+ test (plugin/trino-mysql)                | 2084 | 99%    | 11m 34s | 14m 16s |   381 | 1.3%  | ▼ -18% | ████████████████▇▇▇▇▇▇▇▇▆▆▆▇▆▆ 
+ test (lib/trino-files...ob-cache-memory) | 2088 | 98%    | 10m 34s | 14m 43s |   375 | 1.2%  | ▼ -26% | ██████████████████▇▆▆▆▆▆▆▆▆▆▆▆ 
+ test (plugin/trino-lakehouse)            | 2478 | 99%    | 9m 30s  | 10m 59s |   375 | 1.2%  | ▼ -4%  | ████████████████▇█▇▇▇▇█▇▇▇▇█▇▇ 
+ test (plugin/trino-iceberg, fte-tests)   | 2413 | 99%    | 8m 46s  | 13m 26s |   372 | 1.2%  | ▼ -45% | █████████████████▇▇▅▅▅▅▅▄▅▄▅▅▅ 
+ test (plugin/trino-sqlserver)            | 2094 | 99%    | 10m 41s | 13m 08s |   360 | 1.2%  | ▼ -17% | ████████████████▇▇▇▇▇▇▇▇▆▆▆▆▆▆ 
+ error-prone-checks                       | 2753 | 98%    | 8m 42s  | 11m 42s |   358 | 1.2%  | ▼ -2%  | ▇████████▆██████▇▇████▇▇▇█████ 
+ pt (SuiteDeltaLakeDatabricks154)         | 1174 | 100%   | 14m 32s | 42m 32s |   358 | 1.2%  | ▼ -17% | █▄▄▄▄▄▄▄▄▄▃▄▄▄▄▃▁▁▁▁▂▂▂▁▁▂▂▂▂▂ 
+ test (plugin/trino-hive, test-parquet)   | 2269 | 100%   | 10m 19s | 13m 59s |   356 | 1.2%  | ▼ -51% | ████████▇██▇▇▇▇▇▇▇▇▇▇▇▇▇▄▄▄▄▄▄ 
  test (plugin/trino-ic... floci-and-avro) |  786 | 98%    | 30m 31s | 34m 25s |   352 | 1.2%  |        | ███████████████▇               
- test (plugin/trino-sqlserver)            | 2034 | 99%    | 10m 43s | 13m 10s |   351 | 1.2%  | ▼ -17% | ████████████████▇▇▇▇▇▇▇▇▆▆▆▆▆▆ 
- test (plugin/trino-hive, test-parquet)   | 2205 | 100%   | 10m 28s | 14m 01s |   350 | 1.2%  | ▼ -51% | ████████▇██▇▇▇▇▇▇▇▇▇▇▇▇▇▄▄▄▄▄▄ 
- pt (SuiteDeltaLakeDatabricks154)         | 1123 | 100%   | 14m 39s | 42m 53s |   350 | 1.2%  | ▼ -14% | █▄▄▄▄▄▄▄▄▄▃▄▄▄▄▃▁▁▁▁▂▂▂▁▁▂▂▂▂▂ 
- error-prone-checks                       | 2680 | 98%    | 8m 43s  | 11m 43s |   349 | 1.2%  | ▼ -2%  | ▇████████▆██████▇▇████▇▇▇█████ 
 (30 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/37be44cb86b1a1ec6cf0713b4a2d57f1b9a62ed5/sql/ci-cd/06-jobs-duration.sql)
+[query](https://github.com/trinodb/reports/blob/300fec88bd02421eff554c6a933049f4287905d4/sql/ci-cd/06-jobs-duration.sql)
 
 ## Where runner time goes, by step
 
@@ -176,22 +176,22 @@ Steps other than the tests, like building, checking out, and setting up, are pai
 <tr><th>Step</th><th>Share of runner time</th><th>Median</th></tr>
 </thead>
 <tbody>
-<tr><td>Maven Tests</td><td>39%</td><td>4m 55s</td></tr>
-<tr><td>Product Tests (JUnit suites)</td><td>19%</td><td>2m 18s</td></tr>
+<tr><td>Maven Tests</td><td>39%</td><td>5m 16s</td></tr>
+<tr><td>Product Tests (JUnit suites)</td><td>19%</td><td>2m 21s</td></tr>
 <tr><td>Maven Install</td><td>12%</td><td>1m 29s</td></tr>
 <tr><td>Maven Checks</td><td>4%</td><td>10m 24s</td></tr>
 <tr><td>Run actions/checkout@v7.0.1</td><td>4%</td><td>22s</td></tr>
 <tr><td>Run .github/actions/setup</td><td>4%</td><td>22s</td></tr>
-<tr><td>Product tests artifact</td><td>3%</td><td>23s</td></tr>
+<tr><td>Product tests artifact</td><td>3%</td><td>24s</td></tr>
 <tr><td>Set up job</td><td>2%</td><td>8s</td></tr>
-<tr><td>Run .github/actions/compile-commit</td><td>1%</td><td>5m 41s</td></tr>
+<tr><td>Run .github/actions/compile-commit</td><td>1%</td><td>5m 39s</td></tr>
 <tr><td>Build Trino Docker image for product tests</td><td>1%</td><td>26s</td></tr>
-<tr><td>Upload test results</td><td>1%</td><td>5s</td></tr>
+<tr><td>Upload test results</td><td>1%</td><td>4s</td></tr>
 <tr><td>Build trinodb/github-actions/action-surefire-report</td><td>1%</td><td>6s</td></tr>
 </tbody>
 </table>
 
-[query](https://github.com/trinodb/reports/blob/37be44cb86b1a1ec6cf0713b4a2d57f1b9a62ed5/sql/ci-cd/07-runner-time-by-step.sql)
+[query](https://github.com/trinodb/reports/blob/300fec88bd02421eff554c6a933049f4287905d4/sql/ci-cd/07-runner-time-by-step.sql)
 
 ## When CI is busy
 
@@ -211,7 +211,7 @@ So far, the number of running jobs has not gone above 500, and it stays at 500 f
  Sunday    | ▓░▒░░▒░░░░░░░░▓▒▒▓█▓▒▓██     |                   39 |  516 
 (8 rows)
 </code></pre>
-[query](https://github.com/trinodb/reports/blob/37be44cb86b1a1ec6cf0713b4a2d57f1b9a62ed5/sql/ci-cd/08-busy-hours.sql)
+[query](https://github.com/trinodb/reports/blob/300fec88bd02421eff554c6a933049f4287905d4/sql/ci-cd/08-busy-hours.sql)
 
 ## How long jobs wait for a runner
 
@@ -223,12 +223,12 @@ If waits grow, CI has reached the most jobs it can run at once: see the peaks in
 <tr><th>Runner type</th><th style="text-align: right">Jobs</th><th>Median wait</th><th>P90 wait</th><th>Longest wait</th><th style="text-align: right">Waited over a minute</th></tr>
 </thead>
 <tbody>
-<tr><td>ubuntu-latest</td><td style="text-align: right">253301</td><td>4s</td><td>7s</td><td>16m 36s</td><td style="text-align: right">6654</td></tr>
-<tr><td>ubuntu-24.04-arm</td><td style="text-align: right">1051</td><td>4s</td><td>5s</td><td>46s</td><td style="text-align: right">0</td></tr>
-<tr><td>macos-latest</td><td style="text-align: right">565</td><td>2s</td><td>3s</td><td>9s</td><td style="text-align: right">0</td></tr>
+<tr><td>ubuntu-latest</td><td style="text-align: right">260513</td><td>5s</td><td>7s</td><td>16m 36s</td><td style="text-align: right">6839</td></tr>
+<tr><td>ubuntu-24.04-arm</td><td style="text-align: right">1124</td><td>4s</td><td>5s</td><td>46s</td><td style="text-align: right">0</td></tr>
+<tr><td>macos-latest</td><td style="text-align: right">590</td><td>2s</td><td>3s</td><td>9s</td><td style="text-align: right">0</td></tr>
 </tbody>
 </table>
 
-[query](https://github.com/trinodb/reports/blob/37be44cb86b1a1ec6cf0713b4a2d57f1b9a62ed5/sql/ci-cd/09-queue-time.sql)
+[query](https://github.com/trinodb/reports/blob/300fec88bd02421eff554c6a933049f4287905d4/sql/ci-cd/09-queue-time.sql)
 
-Generated on Mon Dec 28 06:18:54 UTC 2026
+Generated on Mon Dec 28 08:59:27 UTC 2026
